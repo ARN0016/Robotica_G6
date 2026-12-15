@@ -2,12 +2,18 @@
 LIST(APPEND SOURCES
   ../src/specificworker.cpp
   ../src/simple_dwa.cpp
+  ../src/localizer.cpp
+  ../src/corner_detector.cpp
 )
 
 # Headers set
 LIST(APPEND HEADERS
   ../src/specificworker.h
   ../src/simple_dwa.h
+  ../src/localizer.h
+  ../src/corner_detector.h
+  ../src/room_layout.h
+  ../src/localization_types.h
 )
 
 

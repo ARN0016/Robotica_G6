@@ -226,6 +226,18 @@
 			null
 		],
 		[
+			"/home/usuario/Robotica_G6/Practica4/src/corner_detector.h",
+			"MU",
+			"VNU7RW3YIC/moc_corner_detector.cpp",
+			null
+		],
+		[
+			"/home/usuario/Robotica_G6/Practica4/src/localizer.h",
+			"MU",
+			"VNU7RW3YIC/moc_localizer.cpp",
+			null
+		],
+		[
 			"/home/usuario/Robotica_G6/Practica4/src/simple_dwa.h",
 			"MU",
 			"VNU7RW3YIC/moc_simple_dwa.cpp",
@@ -363,6 +375,12 @@
 			null
 		],
 		[ "/home/usuario/Robotica_G6/Practica4/generated/main.cpp", "MU", null ],
+		[
+			"/home/usuario/Robotica_G6/Practica4/src/corner_detector.cpp",
+			"MU",
+			null
+		],
+		[ "/home/usuario/Robotica_G6/Practica4/src/localizer.cpp", "MU", null ],
 		[ "/home/usuario/Robotica_G6/Practica4/src/simple_dwa.cpp", "MU", null ],
 		[
 			"/home/usuario/Robotica_G6/Practica4/src/specificworker.cpp",

@@ -42,6 +42,9 @@
 #include <Eigen/Core>       // Para Eigen::Vector3d
 #include <Eigen/Geometry> 
 #include "simple_dwa.h"
+#include "localization_types.h"
+#include "corner_detector.h"
+
 
 
 
@@ -65,6 +68,7 @@ public:
      */
 	~SpecificWorker();
 
+	
 
 public slots:
 
@@ -137,6 +141,7 @@ private:
 	
 	// Practica 3
 	std::vector<QGraphicsItem*> arc_items;
+	
 	
 signals:
 	//void customSignal();

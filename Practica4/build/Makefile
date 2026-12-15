@@ -188,17 +188,30 @@ ICE_Lidar3D_target/fast:
 .PHONY : ICE_Lidar3D_target/fast
 
 #=============================================================================
-# Target rules for targets named ICE_Camera360RGB_target
+# Target rules for targets named ICE_GenericBase_target
 
 # Build rule for target.
-ICE_Camera360RGB_target: cmake_check_build_system
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 ICE_Camera360RGB_target
-.PHONY : ICE_Camera360RGB_target
+ICE_GenericBase_target: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 ICE_GenericBase_target
+.PHONY : ICE_GenericBase_target
 
 # fast build rule for target.
-ICE_Camera360RGB_target/fast:
-	$(MAKE) $(MAKESILENT) -f generated/CMakeFiles/ICE_Camera360RGB_target.dir/build.make generated/CMakeFiles/ICE_Camera360RGB_target.dir/build
-.PHONY : ICE_Camera360RGB_target/fast
+ICE_GenericBase_target/fast:
+	$(MAKE) $(MAKESILENT) -f generated/CMakeFiles/ICE_GenericBase_target.dir/build.make generated/CMakeFiles/ICE_GenericBase_target.dir/build
+.PHONY : ICE_GenericBase_target/fast
+
+#=============================================================================
+# Target rules for targets named ICE_Person_target
+
+# Build rule for target.
+ICE_Person_target: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 ICE_Person_target
+.PHONY : ICE_Person_target
+
+# fast build rule for target.
+ICE_Person_target/fast:
+	$(MAKE) $(MAKESILENT) -f generated/CMakeFiles/ICE_Person_target.dir/build.make generated/CMakeFiles/ICE_Person_target.dir/build
+.PHONY : ICE_Person_target/fast
 
 #=============================================================================
 # Target rules for targets named ICE_VisualElements_target
@@ -214,17 +227,17 @@ ICE_VisualElements_target/fast:
 .PHONY : ICE_VisualElements_target/fast
 
 #=============================================================================
-# Target rules for targets named ICE_GenericBase_target
+# Target rules for targets named ICE_Camera360RGB_target
 
 # Build rule for target.
-ICE_GenericBase_target: cmake_check_build_system
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 ICE_GenericBase_target
-.PHONY : ICE_GenericBase_target
+ICE_Camera360RGB_target: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 ICE_Camera360RGB_target
+.PHONY : ICE_Camera360RGB_target
 
 # fast build rule for target.
-ICE_GenericBase_target/fast:
-	$(MAKE) $(MAKESILENT) -f generated/CMakeFiles/ICE_GenericBase_target.dir/build.make generated/CMakeFiles/ICE_GenericBase_target.dir/build
-.PHONY : ICE_GenericBase_target/fast
+ICE_Camera360RGB_target/fast:
+	$(MAKE) $(MAKESILENT) -f generated/CMakeFiles/ICE_Camera360RGB_target.dir/build.make generated/CMakeFiles/ICE_Camera360RGB_target.dir/build
+.PHONY : ICE_Camera360RGB_target/fast
 
 #=============================================================================
 # Target rules for targets named ICE_OmniRobot_target
@@ -238,19 +251,6 @@ ICE_OmniRobot_target: cmake_check_build_system
 ICE_OmniRobot_target/fast:
 	$(MAKE) $(MAKESILENT) -f generated/CMakeFiles/ICE_OmniRobot_target.dir/build.make generated/CMakeFiles/ICE_OmniRobot_target.dir/build
 .PHONY : ICE_OmniRobot_target/fast
-
-#=============================================================================
-# Target rules for targets named ICE_Person_target
-
-# Build rule for target.
-ICE_Person_target: cmake_check_build_system
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 ICE_Person_target
-.PHONY : ICE_Person_target
-
-# fast build rule for target.
-ICE_Person_target/fast:
-	$(MAKE) $(MAKESILENT) -f generated/CMakeFiles/ICE_Person_target.dir/build.make generated/CMakeFiles/ICE_Person_target.dir/build
-.PHONY : ICE_Person_target/fast
 
 #=============================================================================
 # Target rules for targets named localiser

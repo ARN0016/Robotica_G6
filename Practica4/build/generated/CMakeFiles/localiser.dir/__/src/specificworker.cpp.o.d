@@ -1307,4 +1307,6 @@ generated/CMakeFiles/localiser.dir/__/src/specificworker.cpp.o: \
  /usr/include/Eigen/src/Eigenvalues/./RealQZ.h \
  /usr/include/Eigen/src/Eigenvalues/MatrixBaseEigenvalues.h \
  /usr/include/Eigen/Core /usr/include/Eigen/Geometry \
- /home/usuario/Robotica_G6/Practica4/src/simple_dwa.h
+ /home/usuario/Robotica_G6/Practica4/src/simple_dwa.h \
+ /home/usuario/Robotica_G6/Practica4/src/localization_types.h \
+ /home/usuario/Robotica_G6/Practica4/src/corner_detector.h

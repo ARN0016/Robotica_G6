@@ -27,7 +27,7 @@ public:
     {
         if (guiDlg->objectName().isEmpty())
             guiDlg->setObjectName("guiDlg");
-        guiDlg->resize(1142, 600);
+        guiDlg->resize(800, 600);
         frame = new QFrame(guiDlg);
         frame->setObjectName("frame");
         frame->setGeometry(QRect(0, 10, 561, 591));
@@ -47,7 +47,7 @@ public:
 
     void retranslateUi(QWidget *guiDlg)
     {
-        guiDlg->setWindowTitle(QCoreApplication::translate("guiDlg", "chocachoca", nullptr));
+        guiDlg->setWindowTitle(QCoreApplication::translate("guiDlg", "localiser", nullptr));
         label->setText(QCoreApplication::translate("guiDlg", "TextLabel", nullptr));
     } // retranslateUi
 

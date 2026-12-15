@@ -1,5 +1,7 @@
 # Hashes of file build rules.
 fc002c2d9788842acf796fa0cb3aa058 /home/usuario/Robotica_G6/Practica4/generated/Camera360RGB.ice
+8ce3c82eec61a98d4c996fddd89981d1 /home/usuario/Robotica_G6/Practica4/generated/FullPoseEstimation.ice
+a1087c3548bcbb8b9d7bb274272f86ef /home/usuario/Robotica_G6/Practica4/generated/FullPoseEstimationPub.ice
 91b6c7c5d6589465345586acd76023a2 /home/usuario/Robotica_G6/Practica4/generated/GenericBase.ice
 d5a0596f1cff4716949129020f82a2fb /home/usuario/Robotica_G6/Practica4/generated/Lidar3D.ice
 a4e414c1f7da61b2c92e020d9bee7c71 /home/usuario/Robotica_G6/Practica4/generated/OmniRobot.ice
@@ -14,6 +16,8 @@ d875ec72478e94df5fcd2e2d0faa8efa /home/usuario/Robotica_G6/Practica4/generated/P
 4eeb1b06de318146fc86ae501bccd176 generated/CMakeFiles/localiser_autogen
 4eeb1b06de318146fc86ae501bccd176 generated/CMakeFiles/localiser_autogen_timestamp_deps
 1c4b5cd7fcefe636be7a3d324a49cf75 generated/Camera360RGB.cpp
+c25ae73239d811223bd007f1d8d5ae39 generated/FullPoseEstimation.cpp
+3ef9feec6d45aaa215986eb1d88e57fb generated/FullPoseEstimationPub.cpp
 6e29b0b1dc2baf29ac298bea6550bdf7 generated/GenericBase.cpp
 296023263adcb7a11286977a98fe811a generated/Lidar3D.cpp
 40744ec85814b76c43933ca249aaf575 generated/OmniRobot.cpp

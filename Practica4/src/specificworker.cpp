@@ -91,6 +91,9 @@ void SpecificWorker::initialize()
 
 void SpecificWorker::compute()
 {
+
+
+
     fps.print("Compute worker", 3000);
 	RoboCompLidar3D::TData lidar_data;
 	

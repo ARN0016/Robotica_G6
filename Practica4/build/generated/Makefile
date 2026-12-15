@@ -190,18 +190,32 @@ ICE_Lidar3D_target/fast:
 .PHONY : ICE_Lidar3D_target/fast
 
 # Convenience name for target.
-generated/CMakeFiles/ICE_Camera360RGB_target.dir/rule:
-	cd /home/usuario/Robotica_G6/Practica4/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 generated/CMakeFiles/ICE_Camera360RGB_target.dir/rule
-.PHONY : generated/CMakeFiles/ICE_Camera360RGB_target.dir/rule
+generated/CMakeFiles/ICE_GenericBase_target.dir/rule:
+	cd /home/usuario/Robotica_G6/Practica4/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 generated/CMakeFiles/ICE_GenericBase_target.dir/rule
+.PHONY : generated/CMakeFiles/ICE_GenericBase_target.dir/rule
 
 # Convenience name for target.
-ICE_Camera360RGB_target: generated/CMakeFiles/ICE_Camera360RGB_target.dir/rule
-.PHONY : ICE_Camera360RGB_target
+ICE_GenericBase_target: generated/CMakeFiles/ICE_GenericBase_target.dir/rule
+.PHONY : ICE_GenericBase_target
 
 # fast build rule for target.
-ICE_Camera360RGB_target/fast:
-	cd /home/usuario/Robotica_G6/Practica4/build && $(MAKE) $(MAKESILENT) -f generated/CMakeFiles/ICE_Camera360RGB_target.dir/build.make generated/CMakeFiles/ICE_Camera360RGB_target.dir/build
-.PHONY : ICE_Camera360RGB_target/fast
+ICE_GenericBase_target/fast:
+	cd /home/usuario/Robotica_G6/Practica4/build && $(MAKE) $(MAKESILENT) -f generated/CMakeFiles/ICE_GenericBase_target.dir/build.make generated/CMakeFiles/ICE_GenericBase_target.dir/build
+.PHONY : ICE_GenericBase_target/fast
+
+# Convenience name for target.
+generated/CMakeFiles/ICE_Person_target.dir/rule:
+	cd /home/usuario/Robotica_G6/Practica4/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 generated/CMakeFiles/ICE_Person_target.dir/rule
+.PHONY : generated/CMakeFiles/ICE_Person_target.dir/rule
+
+# Convenience name for target.
+ICE_Person_target: generated/CMakeFiles/ICE_Person_target.dir/rule
+.PHONY : ICE_Person_target
+
+# fast build rule for target.
+ICE_Person_target/fast:
+	cd /home/usuario/Robotica_G6/Practica4/build && $(MAKE) $(MAKESILENT) -f generated/CMakeFiles/ICE_Person_target.dir/build.make generated/CMakeFiles/ICE_Person_target.dir/build
+.PHONY : ICE_Person_target/fast
 
 # Convenience name for target.
 generated/CMakeFiles/ICE_VisualElements_target.dir/rule:
@@ -218,18 +232,18 @@ ICE_VisualElements_target/fast:
 .PHONY : ICE_VisualElements_target/fast
 
 # Convenience name for target.
-generated/CMakeFiles/ICE_GenericBase_target.dir/rule:
-	cd /home/usuario/Robotica_G6/Practica4/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 generated/CMakeFiles/ICE_GenericBase_target.dir/rule
-.PHONY : generated/CMakeFiles/ICE_GenericBase_target.dir/rule
+generated/CMakeFiles/ICE_Camera360RGB_target.dir/rule:
+	cd /home/usuario/Robotica_G6/Practica4/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 generated/CMakeFiles/ICE_Camera360RGB_target.dir/rule
+.PHONY : generated/CMakeFiles/ICE_Camera360RGB_target.dir/rule
 
 # Convenience name for target.
-ICE_GenericBase_target: generated/CMakeFiles/ICE_GenericBase_target.dir/rule
-.PHONY : ICE_GenericBase_target
+ICE_Camera360RGB_target: generated/CMakeFiles/ICE_Camera360RGB_target.dir/rule
+.PHONY : ICE_Camera360RGB_target
 
 # fast build rule for target.
-ICE_GenericBase_target/fast:
-	cd /home/usuario/Robotica_G6/Practica4/build && $(MAKE) $(MAKESILENT) -f generated/CMakeFiles/ICE_GenericBase_target.dir/build.make generated/CMakeFiles/ICE_GenericBase_target.dir/build
-.PHONY : ICE_GenericBase_target/fast
+ICE_Camera360RGB_target/fast:
+	cd /home/usuario/Robotica_G6/Practica4/build && $(MAKE) $(MAKESILENT) -f generated/CMakeFiles/ICE_Camera360RGB_target.dir/build.make generated/CMakeFiles/ICE_Camera360RGB_target.dir/build
+.PHONY : ICE_Camera360RGB_target/fast
 
 # Convenience name for target.
 generated/CMakeFiles/ICE_OmniRobot_target.dir/rule:
@@ -244,20 +258,6 @@ ICE_OmniRobot_target: generated/CMakeFiles/ICE_OmniRobot_target.dir/rule
 ICE_OmniRobot_target/fast:
 	cd /home/usuario/Robotica_G6/Practica4/build && $(MAKE) $(MAKESILENT) -f generated/CMakeFiles/ICE_OmniRobot_target.dir/build.make generated/CMakeFiles/ICE_OmniRobot_target.dir/build
 .PHONY : ICE_OmniRobot_target/fast
-
-# Convenience name for target.
-generated/CMakeFiles/ICE_Person_target.dir/rule:
-	cd /home/usuario/Robotica_G6/Practica4/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 generated/CMakeFiles/ICE_Person_target.dir/rule
-.PHONY : generated/CMakeFiles/ICE_Person_target.dir/rule
-
-# Convenience name for target.
-ICE_Person_target: generated/CMakeFiles/ICE_Person_target.dir/rule
-.PHONY : ICE_Person_target
-
-# fast build rule for target.
-ICE_Person_target/fast:
-	cd /home/usuario/Robotica_G6/Practica4/build && $(MAKE) $(MAKESILENT) -f generated/CMakeFiles/ICE_Person_target.dir/build.make generated/CMakeFiles/ICE_Person_target.dir/build
-.PHONY : ICE_Person_target/fast
 
 # Convenience name for target.
 generated/CMakeFiles/localiser.dir/rule:
@@ -444,6 +444,54 @@ VisualElements.s: VisualElements.cpp.s
 VisualElements.cpp.s:
 	cd /home/usuario/Robotica_G6/Practica4/build && $(MAKE) $(MAKESILENT) -f generated/CMakeFiles/localiser.dir/build.make generated/CMakeFiles/localiser.dir/VisualElements.cpp.s
 .PHONY : VisualElements.cpp.s
+
+__/src/corner_detector.o: __/src/corner_detector.cpp.o
+.PHONY : __/src/corner_detector.o
+
+# target to build an object file
+__/src/corner_detector.cpp.o:
+	cd /home/usuario/Robotica_G6/Practica4/build && $(MAKE) $(MAKESILENT) -f generated/CMakeFiles/localiser.dir/build.make generated/CMakeFiles/localiser.dir/__/src/corner_detector.cpp.o
+.PHONY : __/src/corner_detector.cpp.o
+
+__/src/corner_detector.i: __/src/corner_detector.cpp.i
+.PHONY : __/src/corner_detector.i
+
+# target to preprocess a source file
+__/src/corner_detector.cpp.i:
+	cd /home/usuario/Robotica_G6/Practica4/build && $(MAKE) $(MAKESILENT) -f generated/CMakeFiles/localiser.dir/build.make generated/CMakeFiles/localiser.dir/__/src/corner_detector.cpp.i
+.PHONY : __/src/corner_detector.cpp.i
+
+__/src/corner_detector.s: __/src/corner_detector.cpp.s
+.PHONY : __/src/corner_detector.s
+
+# target to generate assembly for a file
+__/src/corner_detector.cpp.s:
+	cd /home/usuario/Robotica_G6/Practica4/build && $(MAKE) $(MAKESILENT) -f generated/CMakeFiles/localiser.dir/build.make generated/CMakeFiles/localiser.dir/__/src/corner_detector.cpp.s
+.PHONY : __/src/corner_detector.cpp.s
+
+__/src/localizer.o: __/src/localizer.cpp.o
+.PHONY : __/src/localizer.o
+
+# target to build an object file
+__/src/localizer.cpp.o:
+	cd /home/usuario/Robotica_G6/Practica4/build && $(MAKE) $(MAKESILENT) -f generated/CMakeFiles/localiser.dir/build.make generated/CMakeFiles/localiser.dir/__/src/localizer.cpp.o
+.PHONY : __/src/localizer.cpp.o
+
+__/src/localizer.i: __/src/localizer.cpp.i
+.PHONY : __/src/localizer.i
+
+# target to preprocess a source file
+__/src/localizer.cpp.i:
+	cd /home/usuario/Robotica_G6/Practica4/build && $(MAKE) $(MAKESILENT) -f generated/CMakeFiles/localiser.dir/build.make generated/CMakeFiles/localiser.dir/__/src/localizer.cpp.i
+.PHONY : __/src/localizer.cpp.i
+
+__/src/localizer.s: __/src/localizer.cpp.s
+.PHONY : __/src/localizer.s
+
+# target to generate assembly for a file
+__/src/localizer.cpp.s:
+	cd /home/usuario/Robotica_G6/Practica4/build && $(MAKE) $(MAKESILENT) -f generated/CMakeFiles/localiser.dir/build.make generated/CMakeFiles/localiser.dir/__/src/localizer.cpp.s
+.PHONY : __/src/localizer.cpp.s
 
 __/src/simple_dwa.o: __/src/simple_dwa.cpp.o
 .PHONY : __/src/simple_dwa.o
@@ -725,6 +773,12 @@ help:
 	@echo "... VisualElements.o"
 	@echo "... VisualElements.i"
 	@echo "... VisualElements.s"
+	@echo "... __/src/corner_detector.o"
+	@echo "... __/src/corner_detector.i"
+	@echo "... __/src/corner_detector.s"
+	@echo "... __/src/localizer.o"
+	@echo "... __/src/localizer.i"
+	@echo "... __/src/localizer.s"
 	@echo "... __/src/simple_dwa.o"
 	@echo "... __/src/simple_dwa.i"
 	@echo "... __/src/simple_dwa.s"
