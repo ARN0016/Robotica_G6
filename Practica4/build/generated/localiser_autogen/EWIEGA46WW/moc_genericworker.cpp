@@ -1,20 +1,26 @@
 /****************************************************************************
 ** Meta object code from reading C++ file 'genericworker.h'
 **
-** Created by: The Qt Meta Object Compiler version 68 (Qt 6.4.2)
+** Created by: The Qt Meta Object Compiler version 69 (Qt 6.10.2)
 **
 ** WARNING! All changes made in this file will be lost!
 *****************************************************************************/
 
-#include <memory>
 #include "../../../../generated/genericworker.h"
 #include <QtGui/qtextcursor.h>
-#include <QScreen>
+#include <QtGui/qscreen.h>
 #include <QtCore/qmetatype.h>
+
+#include <QtCore/qtmochelpers.h>
+
+#include <memory>
+
+
+#include <QtCore/qxptype_traits.h>
 #if !defined(Q_MOC_OUTPUT_REVISION)
 #error "The header file 'genericworker.h' doesn't include <QObject>."
-#elif Q_MOC_OUTPUT_REVISION != 68
-#error "This file was generated using the moc from 6.4.2. It"
+#elif Q_MOC_OUTPUT_REVISION != 69
+#error "This file was generated using the moc from 6.10.2. It"
 #error "cannot be used with the include files from this version of Qt."
 #error "(The moc has changed too much.)"
 #endif
@@ -23,133 +29,71 @@
 #define Q_CONSTINIT
 #endif
 
-QT_BEGIN_MOC_NAMESPACE
 QT_WARNING_PUSH
 QT_WARNING_DISABLE_DEPRECATED
+QT_WARNING_DISABLE_GCC("-Wuseless-cast")
 namespace {
-struct qt_meta_stringdata_GenericWorker_t {
-    uint offsetsAndSizes[22];
-    char stringdata0[14];
-    char stringdata1[5];
-    char stringdata2[1];
-    char stringdata3[14];
-    char stringdata4[12];
-    char stringdata5[11];
-    char stringdata6[8];
-    char stringdata7[10];
-    char stringdata8[8];
-    char stringdata9[17];
-    char stringdata10[16];
-};
-#define QT_MOC_LITERAL(ofs, len) \
-    uint(sizeof(qt_meta_stringdata_GenericWorker_t::offsetsAndSizes) + ofs), len 
-Q_CONSTINIT static const qt_meta_stringdata_GenericWorker_t qt_meta_stringdata_GenericWorker = {
-    {
-        QT_MOC_LITERAL(0, 13),  // "GenericWorker"
-        QT_MOC_LITERAL(14, 4),  // "kill"
-        QT_MOC_LITERAL(19, 0),  // ""
-        QT_MOC_LITERAL(20, 13),  // "goToEmergency"
-        QT_MOC_LITERAL(34, 11),  // "goToRestore"
-        QT_MOC_LITERAL(46, 10),  // "initialize"
-        QT_MOC_LITERAL(57, 7),  // "compute"
-        QT_MOC_LITERAL(65, 9),  // "emergency"
-        QT_MOC_LITERAL(75, 7),  // "restore"
-        QT_MOC_LITERAL(83, 16),  // "hibernationCheck"
-        QT_MOC_LITERAL(100, 15)   // "hibernationTick"
-    },
-    "GenericWorker",
-    "kill",
-    "",
-    "goToEmergency",
-    "goToRestore",
-    "initialize",
-    "compute",
-    "emergency",
-    "restore",
-    "hibernationCheck",
-    "hibernationTick"
-};
-#undef QT_MOC_LITERAL
+struct qt_meta_tag_ZN13GenericWorkerE_t {};
 } // unnamed namespace
 
-Q_CONSTINIT static const uint qt_meta_data_GenericWorker[] = {
+template <> constexpr inline auto GenericWorker::qt_create_metaobjectdata<qt_meta_tag_ZN13GenericWorkerE_t>()
+{
+    namespace QMC = QtMocConstants;
+    QtMocHelpers::StringRefStorage qt_stringData {
+        "GenericWorker",
+        "kill",
+        "",
+        "goToEmergency",
+        "goToRestore",
+        "initialize",
+        "compute",
+        "emergency",
+        "restore",
+        "hibernationCheck",
+        "hibernationTick"
+    };
 
- // content:
-      10,       // revision
-       0,       // classname
-       0,    0, // classinfo
-       9,   14, // methods
-       0,    0, // properties
-       0,    0, // enums/sets
-       0,    0, // constructors
-       0,       // flags
-       3,       // signalCount
-
- // signals: name, argc, parameters, tag, flags, initial metatype offsets
-       1,    0,   68,    2, 0x06,    1 /* Public */,
-       3,    0,   69,    2, 0x06,    2 /* Public */,
-       4,    0,   70,    2, 0x06,    3 /* Public */,
-
- // slots: name, argc, parameters, tag, flags, initial metatype offsets
-       5,    0,   71,    2, 0x0a,    4 /* Public */,
-       6,    0,   72,    2, 0x0a,    5 /* Public */,
-       7,    0,   73,    2, 0x0a,    6 /* Public */,
-       8,    0,   74,    2, 0x0a,    7 /* Public */,
-       9,    0,   75,    2, 0x0a,    8 /* Public */,
-      10,    0,   76,    2, 0x0a,    9 /* Public */,
-
- // signals: parameters
-    QMetaType::Void,
-    QMetaType::Void,
-    QMetaType::Void,
-
- // slots: parameters
-    QMetaType::Void,
-    QMetaType::Void,
-    QMetaType::Void,
-    QMetaType::Void,
-    QMetaType::Void,
-    QMetaType::Void,
-
-       0        // eod
-};
-
+    QtMocHelpers::UintData qt_methods {
+        // Signal 'kill'
+        QtMocHelpers::SignalData<void()>(1, 2, QMC::AccessPublic, QMetaType::Void),
+        // Signal 'goToEmergency'
+        QtMocHelpers::SignalData<void()>(3, 2, QMC::AccessPublic, QMetaType::Void),
+        // Signal 'goToRestore'
+        QtMocHelpers::SignalData<void()>(4, 2, QMC::AccessPublic, QMetaType::Void),
+        // Slot 'initialize'
+        QtMocHelpers::SlotData<void()>(5, 2, QMC::AccessPublic, QMetaType::Void),
+        // Slot 'compute'
+        QtMocHelpers::SlotData<void()>(6, 2, QMC::AccessPublic, QMetaType::Void),
+        // Slot 'emergency'
+        QtMocHelpers::SlotData<void()>(7, 2, QMC::AccessPublic, QMetaType::Void),
+        // Slot 'restore'
+        QtMocHelpers::SlotData<void()>(8, 2, QMC::AccessPublic, QMetaType::Void),
+        // Slot 'hibernationCheck'
+        QtMocHelpers::SlotData<void()>(9, 2, QMC::AccessPublic, QMetaType::Void),
+        // Slot 'hibernationTick'
+        QtMocHelpers::SlotData<void()>(10, 2, QMC::AccessPublic, QMetaType::Void),
+    };
+    QtMocHelpers::UintData qt_properties {
+    };
+    QtMocHelpers::UintData qt_enums {
+    };
+    return QtMocHelpers::metaObjectData<GenericWorker, qt_meta_tag_ZN13GenericWorkerE_t>(QMC::MetaObjectFlag{}, qt_stringData,
+            qt_methods, qt_properties, qt_enums);
+}
 Q_CONSTINIT const QMetaObject GenericWorker::staticMetaObject = { {
     QMetaObject::SuperData::link<QWidget::staticMetaObject>(),
-    qt_meta_stringdata_GenericWorker.offsetsAndSizes,
-    qt_meta_data_GenericWorker,
+    qt_staticMetaObjectStaticContent<qt_meta_tag_ZN13GenericWorkerE_t>.stringdata,
+    qt_staticMetaObjectStaticContent<qt_meta_tag_ZN13GenericWorkerE_t>.data,
     qt_static_metacall,
     nullptr,
-    qt_incomplete_metaTypeArray<qt_meta_stringdata_GenericWorker_t,
-        // Q_OBJECT / Q_GADGET
-        QtPrivate::TypeAndForceComplete<GenericWorker, std::true_type>,
-        // method 'kill'
-        QtPrivate::TypeAndForceComplete<void, std::false_type>,
-        // method 'goToEmergency'
-        QtPrivate::TypeAndForceComplete<void, std::false_type>,
-        // method 'goToRestore'
-        QtPrivate::TypeAndForceComplete<void, std::false_type>,
-        // method 'initialize'
-        QtPrivate::TypeAndForceComplete<void, std::false_type>,
-        // method 'compute'
-        QtPrivate::TypeAndForceComplete<void, std::false_type>,
-        // method 'emergency'
-        QtPrivate::TypeAndForceComplete<void, std::false_type>,
-        // method 'restore'
-        QtPrivate::TypeAndForceComplete<void, std::false_type>,
-        // method 'hibernationCheck'
-        QtPrivate::TypeAndForceComplete<void, std::false_type>,
-        // method 'hibernationTick'
-        QtPrivate::TypeAndForceComplete<void, std::false_type>
-    >,
+    qt_staticMetaObjectRelocatingContent<qt_meta_tag_ZN13GenericWorkerE_t>.metaTypes,
     nullptr
 } };
 
 void GenericWorker::qt_static_metacall(QObject *_o, QMetaObject::Call _c, int _id, void **_a)
 {
+    auto *_t = static_cast<GenericWorker *>(_o);
     if (_c == QMetaObject::InvokeMetaMethod) {
-        auto *_t = static_cast<GenericWorker *>(_o);
-        (void)_t;
         switch (_id) {
         case 0: _t->kill(); break;
         case 1: _t->goToEmergency(); break;
@@ -162,31 +106,15 @@ void GenericWorker::qt_static_metacall(QObject *_o, QMetaObject::Call _c, int _i
         case 8: _t->hibernationTick(); break;
         default: ;
         }
-    } else if (_c == QMetaObject::IndexOfMethod) {
-        int *result = reinterpret_cast<int *>(_a[0]);
-        {
-            using _t = void (GenericWorker::*)();
-            if (_t _q_method = &GenericWorker::kill; *reinterpret_cast<_t *>(_a[1]) == _q_method) {
-                *result = 0;
-                return;
-            }
-        }
-        {
-            using _t = void (GenericWorker::*)();
-            if (_t _q_method = &GenericWorker::goToEmergency; *reinterpret_cast<_t *>(_a[1]) == _q_method) {
-                *result = 1;
-                return;
-            }
-        }
-        {
-            using _t = void (GenericWorker::*)();
-            if (_t _q_method = &GenericWorker::goToRestore; *reinterpret_cast<_t *>(_a[1]) == _q_method) {
-                *result = 2;
-                return;
-            }
-        }
     }
-    (void)_a;
+    if (_c == QMetaObject::IndexOfMethod) {
+        if (QtMocHelpers::indexOfMethod<void (GenericWorker::*)()>(_a, &GenericWorker::kill, 0))
+            return;
+        if (QtMocHelpers::indexOfMethod<void (GenericWorker::*)()>(_a, &GenericWorker::goToEmergency, 1))
+            return;
+        if (QtMocHelpers::indexOfMethod<void (GenericWorker::*)()>(_a, &GenericWorker::goToRestore, 2))
+            return;
+    }
 }
 
 const QMetaObject *GenericWorker::metaObject() const
@@ -197,7 +125,7 @@ const QMetaObject *GenericWorker::metaObject() const
 void *GenericWorker::qt_metacast(const char *_clname)
 {
     if (!_clname) return nullptr;
-    if (!strcmp(_clname, qt_meta_stringdata_GenericWorker.stringdata0))
+    if (!strcmp(_clname, qt_staticMetaObjectStaticContent<qt_meta_tag_ZN13GenericWorkerE_t>.strings))
         return static_cast<void*>(this);
     if (!strcmp(_clname, "Ui_guiDlg"))
         return static_cast< Ui_guiDlg*>(this);
@@ -213,7 +141,8 @@ int GenericWorker::qt_metacall(QMetaObject::Call _c, int _id, void **_a)
         if (_id < 9)
             qt_static_metacall(this, _c, _id, _a);
         _id -= 9;
-    } else if (_c == QMetaObject::RegisterMethodArgumentMetaType) {
+    }
+    if (_c == QMetaObject::RegisterMethodArgumentMetaType) {
         if (_id < 9)
             *reinterpret_cast<QMetaType *>(_a[0]) = QMetaType();
         _id -= 9;
@@ -239,4 +168,3 @@ void GenericWorker::goToRestore()
     QMetaObject::activate(this, &staticMetaObject, 2, nullptr);
 }
 QT_WARNING_POP
-QT_END_MOC_NAMESPACE

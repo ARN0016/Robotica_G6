@@ -72,13 +72,44 @@ void SpecificWorker::initialize()
 	GenericWorker::initialize();
 
 
-	this->dimensions = QRectF(-6000, -3000, 12000, 6000);
+	/* this->dimensions = QRectF(-6000, -3000, 12000, 6000);
 	viewer = new AbstractGraphicViewer(this->frame, this->dimensions);
+
+
 	this->resize(900,450);
 	viewer->show();
 	const auto rob = viewer->add_robot(ROBOT_LENGTH, ROBOT_LENGTH, 0, 190, QColor("Blue"));
 	robot_polygon = std::get<0>(rob);
 
+	connect(viewer, &AbstractGraphicViewer::new_mouse_coordinates, this, &SpecificWorker::new_target_slot);
+ */
+	this->dimensions = QRectF(-6000, -3000, 12000, 6000);
+	viewer = new AbstractGraphicViewer(this->frame, this->dimensions);
+	this->resize(1210,420);
+	viewer->show();
+	robot_draw = std::get<0>(viewer->add_robot(ROBOT_LENGTH, ROBOT_LENGTH, 0, 190, QColor("Blue")));
+ 
+	// Segundo canvas: la habitacion, dentro de frame_2
+	viewer_room = new AbstractGraphicViewer(this->frame_2, QRectF(-8500, -18500, 9000, 15500));
+	robot_room_draw = std::get<0>(viewer_room->add_robot(ROBOT_LENGTH, ROBOT_LENGTH, 0, 190, QColor("Blue")));
+ 
+	// Esquinas de beta_windows_corners.csv (mm)
+	viewer_room->scene.addPolygon(QPolygonF({
+		{-100, -4357},  {-3259, -4357},  {-3259, -3555},  {-7979, -3555},  {-7979, -17958},
+		{-100, -17958}, {-100, -16458},  {-300, -16458},  {-300, -5857},   {-100, -5857}
+	}), QPen(Qt::black, 60));
+ 
+	// Pose inicial indicada en el CSV
+	robot_room_draw->setPos(-1920, -9453);
+	robot_room_draw->setRotation(qRadiansToDegrees(2.4133));
+	viewer_room->show();
+ 
+	// Encuadra la habitacion cuando el widget ya tiene su tamaño definitivo
+	QTimer::singleShot(200, this, [this]()
+	{
+		viewer_room->fitInView(QRectF(-8500, -18500, 9000, 15500), Qt::KeepAspectRatio);
+	});
+ 
 	connect(viewer, &AbstractGraphicViewer::new_mouse_coordinates, this, &SpecificWorker::new_target_slot);
 
     //initializeCODE

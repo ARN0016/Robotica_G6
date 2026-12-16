@@ -1,0 +1,2 @@
+set(__QT_DEPLOY_TARGET_localiser_FILE /home/usuario/Robotica_G6/Practica4/bin/localiser)
+set(__QT_DEPLOY_TARGET_localiser_TYPE EXECUTABLE)

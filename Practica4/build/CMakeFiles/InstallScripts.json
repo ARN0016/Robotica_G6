@@ -1,0 +1,8 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/usuario/Robotica_G6/Practica4/build/cmake_install.cmake",
+		"/home/usuario/Robotica_G6/Practica4/build/generated/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

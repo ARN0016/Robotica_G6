@@ -101,10 +101,14 @@ public slots:
 	int startup_check();
 
 private:
+	// QRectF dimensions;
+	// AbstractGraphicViewer *viewer;
+	// const int ROBOT_LENGTH = 400;
+	// QGraphicsItem *robot_polygon;
 	QRectF dimensions;
-	AbstractGraphicViewer *viewer;
+	AbstractGraphicViewer *viewer, *viewer_room;
 	const int ROBOT_LENGTH = 400;
-	QGraphicsItem *robot_polygon;
+	QGraphicsItem *robot_draw, *robot_room_draw;
 
 	enum class STATE {
 		IDLE,

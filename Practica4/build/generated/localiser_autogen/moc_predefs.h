@@ -1,4 +1,5 @@
 #define __DBL_MIN_EXP__ (-1021)
+#define __LDBL_MANT_DIG__ 64
 #define __cpp_nontype_template_parameter_auto 201606L
 #define __UINT_LEAST16_MAX__ 0xffff
 #define __FLT16_HAS_QUIET_NAN__ 1
@@ -19,8 +20,9 @@
 #define __SCHAR_WIDTH__ 8
 #define __WINT_MAX__ 0xffffffffU
 #define __FLT32_MIN_EXP__ (-125)
-#define __cpp_static_assert 201411L
+#define __cpp_static_assert 202306L
 #define __BFLT16_MIN_10_EXP__ (-37)
+#define __cpp_inheriting_constructors 201511L
 #define QT_GUI_LIB 1
 #define __ORDER_LITTLE_ENDIAN__ 1234
 #define __WCHAR_MAX__ 0x7fffffff
@@ -81,6 +83,7 @@
 #define __GXX_EXPERIMENTAL_CXX0X__ 1
 #define __DBL_DENORM_MIN__ double(4.94065645841246544176568792868221372e-324L)
 #define __FLT128_MIN_EXP__ (-16381)
+#define __DEC64X_MAX_EXP__ 6145
 #define __WINT_MIN__ 0U
 #define __FLT128_MIN_10_EXP__ (-4931)
 #define __FLT32X_IS_IEC_60559__ 1
@@ -104,8 +107,10 @@
 #define __FLT64X_EPSILON__ 1.08420217248550443400745280086994171e-19F64x
 #define __STDC_HOSTED__ 1
 #define __DEC64_MIN_EXP__ (-382)
+#define __cpp_pp_embed 202502L
 #define __cpp_decltype_auto 201304L
 #define __DBL_DIG__ 15
+#define __STDC_EMBED_EMPTY__ 2
 #define __FLT_EPSILON__ 1.19209289550781250000000000000000000e-7F
 #define __cpp_char8_t 202207L
 #define __GXX_WEAK__ 1
@@ -132,15 +137,15 @@
 #define __INT16_MAX__ 0x7fff
 #define __FLT64_MIN_EXP__ (-1021)
 #define __cpp_using_enum 201907L
+#define __DEC64X_EPSILON__ 1E-33D64x
 #define __FLT64X_MIN_10_EXP__ (-4931)
 #define __LDBL_HAS_QUIET_NAN__ 1
-#define __cpp_return_type_deduction 201304L
 #define __FLT16_MIN_EXP__ (-13)
 #define __FLT64_MANT_DIG__ 53
 #define __cpp_consteval 202211L
 #define __FLT64X_MANT_DIG__ 64
 #define __BFLT16_DIG__ 2
-#define __GNUC__ 14
+#define __GNUC__ 15
 #define __GXX_RTTI 1
 #define __pie__ 2
 #define __MMX__ 1
@@ -150,6 +155,7 @@
 #define __STDC_UTF_16__ 1
 #define __FLT64_MAX_10_EXP__ 308
 #define __BFLT16_IS_IEC_60559__ 0
+#define __cpp_variadic_friend 202403L
 #define __STDCPP_FLOAT128_T__ 1
 #define __FLT16_MAX_10_EXP__ 4
 #define __cpp_delegating_constructors 200604L
@@ -171,7 +177,7 @@
 #define QT_WIDGETS_LIB 1
 #define __SEG_GS 1
 #define __BFLT16_EPSILON__ 7.81250000000000000000000000000000000e-3BF16
-#define __cplusplus 202302L
+#define __cplusplus 202400L
 #define __cpp_ref_qualifiers 200710L
 #define __DEC32_MIN__ 1E-95DF
 #define __DEPRECATED 1
@@ -180,15 +186,17 @@
 #define __WCHAR_WIDTH__ 32
 #define __FLT32_MAX__ 3.40282346638528859811704183484516925e+38F32
 #define __DEC128_EPSILON__ 1E-33DL
+#define __cpp_placeholder_variables 202306L
 #define __FLT16_DECIMAL_DIG__ 5
 #define __SSE2_MATH__ 1
 #define __ATOMIC_HLE_RELEASE 131072
 #define __PTRDIFF_MAX__ 0x7fffffffffffffffL
 #define __amd64 1
 #define __STDCPP_FLOAT64_T__ 1
+#define __DEC64X_MAX__ 9.999999999999999999999999999999999E6144D64x
 #define QT_XML_LIB 1
 #define __ATOMIC_HLE_ACQUIRE 65536
-#define __GNUG__ 14
+#define __GNUG__ 15
 #define __LONG_LONG_MAX__ 0x7fffffffffffffffLL
 #define __SIZEOF_SIZE_T__ 8
 #define __BFLT16_HAS_INFINITY__ 1
@@ -201,7 +209,7 @@
 #define __FLT32_MAX_EXP__ 128
 #define ABI_ID "ELF"
 #define __cpp_hex_float 201603L
-#define __GXX_ABI_VERSION 1019
+#define __GXX_ABI_VERSION 1020
 #define __FLT_MIN_EXP__ (-125)
 #define __GCC_HAVE_DWARF2_CFI_ASM 1
 #define __x86_64 1
@@ -220,6 +228,7 @@
 #define __FLT32X_EPSILON__ 2.22044604925031308084726333618164062e-16F32x
 #define __LDBL_MAX_EXP__ 16384
 #define __DECIMAL_BID_FORMAT__ 1
+#define __cpp_pack_indexing 202311L
 #define __FLT64_MIN_10_EXP__ (-307)
 #define __FLT16_MIN_10_EXP__ (-4)
 #define __FLT64X_DECIMAL_DIG__ 21
@@ -234,19 +243,22 @@
 #define __DEC_EVAL_METHOD__ 2
 #define __FLT_MANT_DIG__ 24
 #define __LDBL_DECIMAL_DIG__ 21
-#define __VERSION__ "14.2.0"
+#define __VERSION__ "15.2.0"
 #define __cpp_multidimensional_subscript 202211L
 #define __UINT64_C(c) c ## UL
 #define __cpp_unicode_characters 201411L
 #define __cpp_implicit_move 202207L
+#define __DEC64X_MIN__ 1E-6143D64x
 #define _STDC_PREDEF_H 1
 #define __cpp_if_consteval 202106L
 #define __INT_LEAST32_MAX__ 0x7fffffff
 #define __GCC_ATOMIC_INT_LOCK_FREE 2
 #define __FLT128_MAX_EXP__ 16384
 #define NDEBUG 1
+#define __cpp_deleted_function 202403L
 #define __cpp_conditional_explicit 201806L
 #define __FLT32_MANT_DIG__ 24
+#define __cpp_decltype 200707L
 #define __FLOAT_WORD_ORDER__ __ORDER_LITTLE_ENDIAN__
 #define SIZEOF_DPTR (sizeof(void*))
 #define __FLT32X_MIN_EXP__ (-1021)
@@ -266,6 +278,7 @@
 #define __cpp_constinit 201907L
 #define __INT_FAST32_TYPE__ long int
 #define __UINT_LEAST16_TYPE__ short unsigned int
+#define __DEC64X_MANT_DIG__ 34
 #define __DEC128_MAX_EXP__ 6145
 #define unix 1
 #define __DBL_HAS_DENORM__ 1
@@ -290,7 +303,7 @@
 #define __k8 1
 #define __FLT32X_MIN__ 2.22507385850720138309023271733240406e-308F32x
 #define __SIG_ATOMIC_MAX__ 0x7fffffff
-#define __cpp_constexpr 202211L
+#define __cpp_constexpr 202406L
 #define __GCC_ATOMIC_WCHAR_T_LOCK_FREE 2
 #define __USER_LABEL_PREFIX__ 
 #define __STDC_IEC_60559_BFP__ 201404L
@@ -303,6 +316,7 @@
 #define __FLT16_IS_IEC_60559__ 1
 #define __FLT16_MAX_EXP__ 16
 #define __DEC32_SUBNORMAL_MIN__ 0.000001E-95DF
+#define __STDC_EMBED_FOUND__ 1
 #define __INT_FAST16_MAX__ 0x7fffffffffffffffL
 #define __GCC_CONSTRUCTIVE_SIZE 64
 #define __FLT64_DIG__ 15
@@ -318,9 +332,11 @@
 #define __cpp_unicode_literals 200710L
 #define __UINT_FAST16_TYPE__ long unsigned int
 #define __DEC64_MAX__ 9.999999999999999E384DD
+#define __STDC_EMBED_NOT_FOUND__ 0
 #define __INT_FAST32_WIDTH__ 64
 #define __CHAR16_TYPE__ short unsigned int
 #define __PRAGMA_REDEFINE_EXTNAME 1
+#define __DEC64X_SUBNORMAL_MIN__ 0.000000000000000000000000000000001E-6143D64x
 #define __SIZE_WIDTH__ 64
 #define __SEG_FS 1
 #define __INT_LEAST16_MAX__ 0x7fff
@@ -333,7 +349,7 @@
 #define __INT_LEAST8_TYPE__ signed char
 #define __FLT16_MAX__ 6.55040000000000000000000000000000000e+4F16
 #define __FLT128_MIN__ 3.36210314311209350626267781732175260e-4932F128
-#define __cpp_structured_bindings 201606L
+#define __cpp_structured_bindings 202403L
 #define __SIZEOF_INT__ 4
 #define __DEC32_MAX_EXP__ 97
 #define __INT_FAST8_MAX__ 0x7f
@@ -347,8 +363,7 @@
 #define __EXCEPTIONS 1
 #define __UINT16_C(c) c
 #define __PTRDIFF_WIDTH__ 64
-#define __LDBL_MANT_DIG__ 64
-#define __cpp_range_based_for 201603L
+#define __cpp_range_based_for 202211L
 #define __INT_FAST16_WIDTH__ 64
 #define __FLT64_HAS_INFINITY__ 1
 #define __FLT64X_MAX__ 1.18973149535723176502126385303097021e+4932F64x
@@ -369,7 +384,6 @@
 #define __INT_FAST64_WIDTH__ 64
 #define __cpp_nontype_template_parameter_class 201806L
 #define __cpp_concepts 202002L
-#define __cpp_decltype 200707L
 #define __INT_FAST64_MAX__ 0x7fffffffffffffffL
 #define __GCC_ATOMIC_TEST_AND_SET_TRUEVAL 1
 #define __FLT_NORM_MAX__ 3.40282346638528859811704183484516925e+38F
@@ -385,7 +399,6 @@
 #define __FLT_MAX_EXP__ 128
 #define __ORDER_BIG_ENDIAN__ 4321
 #define __DBL_MANT_DIG__ 53
-#define __cpp_inheriting_constructors 201511L
 #define QT_CORE_LIB 1
 #define __SIZEOF_FLOAT128__ 16
 #define __BFLT16_MANT_DIG__ 8
@@ -397,6 +410,7 @@
 #define __SSE__ 1
 #define __LDBL_MIN_EXP__ (-16381)
 #define __FLT64_MAX__ 1.79769313486231570814527423731704357e+308F64
+#define __DEC64X_MIN_EXP__ (-6142)
 #define __amd64__ 1
 #define __WINT_WIDTH__ 32
 #define __INT_LEAST64_WIDTH__ 64
@@ -405,6 +419,7 @@
 #define __SIZEOF_INT128__ 16
 #define __FLT16_MIN__ 6.10351562500000000000000000000000000e-5F16
 #define __FLT64X_IS_IEC_60559__ 1
+#define __GXX_CONSTEXPR_ASM__ 1
 #define __LDBL_MAX_10_EXP__ 4932
 #define __ATOMIC_RELAXED 0
 #define __DBL_EPSILON__ double(2.22044604925031308084726333618164062e-16L)
@@ -412,6 +427,7 @@
 #define _LP64 1
 #define __UINT8_C(c) c
 #define __FLT64_MAX_EXP__ 1024
+#define __cpp_return_type_deduction 201304L
 #define __SIZEOF_WCHAR_T__ 4
 #define __GNUC_PATCHLEVEL__ 0
 #define __FLT128_NORM_MAX__ 1.18973149535723176508575932662800702e+4932F128
@@ -440,6 +456,7 @@
 #define __FLT32_DIG__ 6
 #define __UINT64_TYPE__ long unsigned int
 #define __UINT32_C(c) c ## U
+#define ARCHITECTURE_ID "x86_64"
 #define __cpp_alias_templates 200704L
 #define __cpp_constexpr_dynamic_alloc 201907L
 #define __FLT_DENORM_MIN__ 1.40129846432481707092372958328991613e-45F
