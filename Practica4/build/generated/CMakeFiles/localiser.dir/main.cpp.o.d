@@ -1649,4 +1649,6 @@ generated/CMakeFiles/localiser.dir/main.cpp.o: \
  /usr/include/Eigen/Core /usr/include/Eigen/Geometry \
  /home/usuario/Robotica_G6/Practica4/generated/../src/simple_dwa.h \
  /home/usuario/Robotica_G6/Practica4/generated/../src/localization_types.h \
- /home/usuario/Robotica_G6/Practica4/generated/../src/corner_detector.h
+ /home/usuario/Robotica_G6/Practica4/generated/../src/corner_detector.h \
+ /home/usuario/Robotica_G6/Practica4/generated/../src/localizer.h \
+ /home/usuario/Robotica_G6/Practica4/generated/../src/room_layout.h

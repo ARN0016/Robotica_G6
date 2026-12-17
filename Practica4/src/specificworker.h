@@ -44,7 +44,8 @@
 #include "simple_dwa.h"
 #include "localization_types.h"
 #include "corner_detector.h"
-
+#include "localizer.h"
+#include "room_layout.h"
 
 
 
@@ -110,6 +111,14 @@ private:
 	const int ROBOT_LENGTH = 400;
 	QGraphicsItem *robot_draw, *robot_room_draw;
 
+	//Practica 4
+	std::unique_ptr<RoomLayout> room_layout;
+		std::unique_ptr<Localizer> localizer;
+		CornerDetector corner_detector;
+		Pose2D current_pose{-1920.f, -9453.f, 2.4133f};
+		bool localized = false;
+
+		
 	enum class STATE {
 		IDLE,
 		FORWARD,

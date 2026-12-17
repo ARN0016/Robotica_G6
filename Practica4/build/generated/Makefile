@@ -493,6 +493,30 @@ __/src/localizer.cpp.s:
 	cd /home/usuario/Robotica_G6/Practica4/build && $(MAKE) $(MAKESILENT) -f generated/CMakeFiles/localiser.dir/build.make generated/CMakeFiles/localiser.dir/__/src/localizer.cpp.s
 .PHONY : __/src/localizer.cpp.s
 
+__/src/room_layout.o: __/src/room_layout.cpp.o
+.PHONY : __/src/room_layout.o
+
+# target to build an object file
+__/src/room_layout.cpp.o:
+	cd /home/usuario/Robotica_G6/Practica4/build && $(MAKE) $(MAKESILENT) -f generated/CMakeFiles/localiser.dir/build.make generated/CMakeFiles/localiser.dir/__/src/room_layout.cpp.o
+.PHONY : __/src/room_layout.cpp.o
+
+__/src/room_layout.i: __/src/room_layout.cpp.i
+.PHONY : __/src/room_layout.i
+
+# target to preprocess a source file
+__/src/room_layout.cpp.i:
+	cd /home/usuario/Robotica_G6/Practica4/build && $(MAKE) $(MAKESILENT) -f generated/CMakeFiles/localiser.dir/build.make generated/CMakeFiles/localiser.dir/__/src/room_layout.cpp.i
+.PHONY : __/src/room_layout.cpp.i
+
+__/src/room_layout.s: __/src/room_layout.cpp.s
+.PHONY : __/src/room_layout.s
+
+# target to generate assembly for a file
+__/src/room_layout.cpp.s:
+	cd /home/usuario/Robotica_G6/Practica4/build && $(MAKE) $(MAKESILENT) -f generated/CMakeFiles/localiser.dir/build.make generated/CMakeFiles/localiser.dir/__/src/room_layout.cpp.s
+.PHONY : __/src/room_layout.cpp.s
+
 __/src/simple_dwa.o: __/src/simple_dwa.cpp.o
 .PHONY : __/src/simple_dwa.o
 
@@ -779,6 +803,9 @@ help:
 	@echo "... __/src/localizer.o"
 	@echo "... __/src/localizer.i"
 	@echo "... __/src/localizer.s"
+	@echo "... __/src/room_layout.o"
+	@echo "... __/src/room_layout.i"
+	@echo "... __/src/room_layout.s"
 	@echo "... __/src/simple_dwa.o"
 	@echo "... __/src/simple_dwa.i"
 	@echo "... __/src/simple_dwa.s"

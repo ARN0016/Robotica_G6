@@ -323,6 +323,12 @@
 			null
 		],
 		[
+			"/home/usuario/Robotica_G6/Practica4/src/room_layout.h",
+			"MU",
+			"VNU7RW3YIC/moc_room_layout.cpp",
+			null
+		],
+		[
 			"/home/usuario/Robotica_G6/Practica4/src/simple_dwa.h",
 			"MU",
 			"VNU7RW3YIC/moc_simple_dwa.cpp",
@@ -467,6 +473,7 @@
 			null
 		],
 		[ "/home/usuario/Robotica_G6/Practica4/src/localizer.cpp", "MU", null ],
+		[ "/home/usuario/Robotica_G6/Practica4/src/room_layout.cpp", "MU", null ],
 		[ "/home/usuario/Robotica_G6/Practica4/src/simple_dwa.cpp", "MU", null ],
 		[
 			"/home/usuario/Robotica_G6/Practica4/src/specificworker.cpp",

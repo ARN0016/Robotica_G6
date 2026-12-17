@@ -9,6 +9,8 @@
   /home/usuario/Robotica_G6/Practica4/generated/genericworker.h \
   /home/usuario/Robotica_G6/Practica4/src/corner_detector.h \
   /home/usuario/Robotica_G6/Practica4/src/localization_types.h \
+  /home/usuario/Robotica_G6/Practica4/src/localizer.h \
+  /home/usuario/Robotica_G6/Practica4/src/room_layout.h \
   /home/usuario/Robotica_G6/Practica4/src/simple_dwa.h \
   /home/usuario/robocomp/core/classes/ConfigLoader/ConfigLoader.h \
   /home/usuario/robocomp/core/classes/ConfigLoader/ConfigLoader.tpp \

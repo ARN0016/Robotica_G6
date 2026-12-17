@@ -4,6 +4,7 @@ LIST(APPEND SOURCES
   ../src/simple_dwa.cpp
   ../src/localizer.cpp
   ../src/corner_detector.cpp
+  ../src/room_layout.cpp
 )
 
 # Headers set

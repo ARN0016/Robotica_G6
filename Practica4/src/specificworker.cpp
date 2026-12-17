@@ -109,6 +109,9 @@ void SpecificWorker::initialize()
 	{
 		viewer_room->fitInView(QRectF(-8500, -18500, 9000, 15500), Qt::KeepAspectRatio);
 	});
+
+	room_layout = std::make_unique<RoomLayout>("beta_windows_corners.csv");
+	localizer = std::make_unique<Localizer>(*room_layout);
  
 	connect(viewer, &AbstractGraphicViewer::new_mouse_coordinates, this, &SpecificWorker::new_target_slot);
 
@@ -150,7 +153,114 @@ void SpecificWorker::compute()
 	  std::cout << "Error reading from Lidar" << e << std::endl;
 	}
 
-	
+	// lidar -> Vector3f
+	std::vector<Eigen::Vector3f> lidar_pts;
+	lidar_pts.reserve(lidar_data.points.size());
+	for (const auto &p : lidar_data.points)
+		lidar_pts.emplace_back(p.x, p.y, p.z);
+
+	// Localizacion por esquinas (cuadro central)
+	const auto corners = corner_detector.detect(lidar_pts);
+
+
+	std::vector<Eigen::Vector2f> altos;
+	for (const auto &p : lidar_pts)
+		if (p.z() >= 1800.f and p.head<2>().norm() > 400.f) altos.emplace_back(p.x(), p.y());
+	const size_t salto = std::max<size_t>(1, altos.size() / 200);
+
+	// 1. Cada esquina detectada, emparejada con cada esquina de la sala del mismo tipo, da una pose
+	//    completa: la bisectriz fija el giro y la posicion fija x, y
+	const auto paredes = room_layout->walls();
+	std::vector<std::pair<float, Pose2D>> candidatas;     // (fraccion de puntos sobre una pared, pose)
+	float maxima = 0.f;
+	for (const auto &d : corners)
+		for (const auto &n : room_layout->corners())
+		{
+			if (d.convex != n.convex) continue;
+			const float th = std::atan2(d.bisector.x() * n.bisector.y() - d.bisector.y() * n.bisector.x(),
+			                            d.bisector.dot(n.bisector));
+			const Eigen::Vector2f t = n.p - Eigen::Rotation2Df(th) * d.p;
+			if (not room_layout->bounds().contains(t)) continue;
+
+			int sobre = 0, total = 0;
+			for (size_t i = 0; i < altos.size(); i += salto, ++total)
+			{
+				const Eigen::Vector2f q = Eigen::Rotation2Df(th) * altos[i] + t;
+				for (const auto &s : paredes)
+				{
+					const Eigen::Vector2f v = s.b - s.a;
+					const float u = std::clamp((q - s.a).dot(v) / v.squaredNorm(), 0.f, 1.f);
+					if ((q - s.a - u * v).norm() < 250.f) { ++sobre; break; }
+				}
+			}
+			const float ajuste = total > 0 ? static_cast<float>(sobre) / total : 0.f;
+			maxima = std::max(maxima, ajuste);
+			candidatas.push_back({ajuste, Pose2D{t.x(), t.y(), th}});
+		}
+
+	// 2. Entre las que mejor encajan, la mas cercana a la pose anterior
+	Pose2D nueva = current_pose;
+	float cerca = 1e9f;
+	for (const auto &[ajuste, p] : candidatas)
+	{
+		const float dist = std::hypot(p.x - current_pose.x, p.y - current_pose.y);
+		if (maxima >= 0.4f and ajuste >= maxima - 0.05f and dist < cerca) { cerca = dist; nueva = p; }
+	}
+
+	// 3. Con 2 parejas o mas, ajuste en forma cerrada
+	const auto r = localizer->track(corners, nueva);
+	if (r.matched >= 2 and room_layout->bounds().contains(Eigen::Vector2f(r.pose.x, r.pose.y)))
+		nueva = r.pose;
+	current_pose = nueva;
+
+	//Este bloque es el que funciona pero se queda pillado
+	/* // 1. Cada esquina detectada, emparejada con cada esquina de la sala del mismo tipo, da una pose
+	//    completa: la bisectriz fija el giro y la posicion fija x, y. Gana la mas parecida a la anterior.
+	Pose2D nueva = current_pose;
+	float mejor = 1500.f;
+	for (const auto &d : corners)
+		for (const auto &n : room_layout->corners())
+		{
+			const float th = std::atan2(d.bisector.x() * n.bisector.y() - d.bisector.y() * n.bisector.x(),
+			                            d.bisector.dot(n.bisector));
+			const float giro = std::fabs(std::remainder(th - current_pose.theta, 2.f * static_cast<float>(M_PI)));
+			const Eigen::Vector2f t = n.p - Eigen::Rotation2Df(th) * d.p;
+			const float coste = (t - Eigen::Vector2f(current_pose.x, current_pose.y)).norm() + 1000.f * giro;
+			if (d.convex != n.convex or giro > 0.6f or coste >= mejor) continue;
+			mejor = coste;
+			nueva = Pose2D{t.x(), t.y(), th};
+		}
+
+	// 2. Con 2 parejas o mas, ajuste en forma cerrada
+	const auto r = localizer->track(corners, nueva);
+	if (r.matched >= 2)
+		nueva = r.pose;
+	else if (mejor >= 1500.f and corners.size() >= 2)        // perdido: relocalizar desde cero
+		if (const auto g = localizer->globalize(corners); g.has_value())
+			nueva = g.value();
+
+	// nunca fuera de la sala
+	if (room_layout->bounds().contains(Eigen::Vector2f(nueva.x, nueva.y)))
+		current_pose = nueva; */
+
+	robot_room_draw->setPos(current_pose.x, current_pose.y);
+	robot_room_draw->setRotation(qRadiansToDegrees(current_pose.theta));
+
+	// Esquinas: cuadrados = sala (rojo convexa, verde concava), circulos = detectadas
+	static std::vector<QGraphicsItem *> marcas;
+	for (auto *m : marcas) delete m;
+	marcas.clear();
+	for (const auto &n : room_layout->corners())
+		marcas.push_back(viewer_room->scene.addRect(n.p.x() - 150, n.p.y() - 150, 300, 300,
+		                                            Qt::NoPen, n.convex ? Qt::red : Qt::darkGreen));
+	for (const auto &d : corners)
+	{
+		const Eigen::Vector2f w = Eigen::Rotation2Df(current_pose.theta) * d.p + Eigen::Vector2f(current_pose.x, current_pose.y);
+		marcas.push_back(viewer_room->scene.addEllipse(w.x() - 300, w.y() - 300, 600, 600, QPen(Qt::red, 100)));
+	}
+
+	qInfo() << "esquinas:" << corners.size() << "emparejadas:" << r.matched
+	        << "pose:" << current_pose.x << current_pose.y << current_pose.theta;
 
 	RoboCompVisualElements::TObjects objects;
 	QRect roi;
@@ -163,7 +273,8 @@ void SpecificWorker::compute()
 		return;
 	}
 	if (objects.objects.empty()) {
-		qWarning() << "no person detected"; 
+		//move_robot(0.f, 0.f);
+		qWarning() << "no person detected";
 		return;
 	}
 
@@ -208,11 +319,11 @@ void SpecificWorker::compute()
 	const Eigen::Vector2f person_pos{ depth_from_proj * std::sin(person_angle),
 									depth_from_proj * std::cos(person_angle) };
 
-	// lidar -> Vector3f
+	/* // lidar -> Vector3f
 	std::vector<Eigen::Vector3f> lidar_pts;
 	lidar_pts.reserve(lidar_data.points.size());
 	for (const auto &p : lidar_data.points)
-		lidar_pts.emplace_back(p.x, p.y, p.z);
+		lidar_pts.emplace_back(p.x, p.y, p.z); */
 
 	const auto obstacles = dwa.obstacle_points(lidar_pts, person_pos);
 	const auto cmd = dwa.update(person_pos, obstacles);
@@ -242,10 +353,6 @@ void SpecificWorker::compute()
 	// members: SimpleDWA dwa_; person_ = your person estimate (x, y), mm, robot frame
 
 	//Trazado de los arcos Practica 3.
-	
-
-	
-	
 	
 	for (size_t i = 0; i < dwa.arcs().size(); ++i)
 	{

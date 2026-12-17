@@ -205,10 +205,24 @@ generated/CMakeFiles/localiser.dir/__/src/corner_detector.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/localiser.dir/__/src/corner_detector.cpp.s"
 	cd /home/usuario/Robotica_G6/Practica4/build/generated && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/usuario/Robotica_G6/Practica4/src/corner_detector.cpp -o CMakeFiles/localiser.dir/__/src/corner_detector.cpp.s
 
+generated/CMakeFiles/localiser.dir/__/src/room_layout.cpp.o: generated/CMakeFiles/localiser.dir/flags.make
+generated/CMakeFiles/localiser.dir/__/src/room_layout.cpp.o: /home/usuario/Robotica_G6/Practica4/src/room_layout.cpp
+generated/CMakeFiles/localiser.dir/__/src/room_layout.cpp.o: generated/CMakeFiles/localiser.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/usuario/Robotica_G6/Practica4/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_14) "Building CXX object generated/CMakeFiles/localiser.dir/__/src/room_layout.cpp.o"
+	cd /home/usuario/Robotica_G6/Practica4/build/generated && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT generated/CMakeFiles/localiser.dir/__/src/room_layout.cpp.o -MF CMakeFiles/localiser.dir/__/src/room_layout.cpp.o.d -o CMakeFiles/localiser.dir/__/src/room_layout.cpp.o -c /home/usuario/Robotica_G6/Practica4/src/room_layout.cpp
+
+generated/CMakeFiles/localiser.dir/__/src/room_layout.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/localiser.dir/__/src/room_layout.cpp.i"
+	cd /home/usuario/Robotica_G6/Practica4/build/generated && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/usuario/Robotica_G6/Practica4/src/room_layout.cpp > CMakeFiles/localiser.dir/__/src/room_layout.cpp.i
+
+generated/CMakeFiles/localiser.dir/__/src/room_layout.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/localiser.dir/__/src/room_layout.cpp.s"
+	cd /home/usuario/Robotica_G6/Practica4/build/generated && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/usuario/Robotica_G6/Practica4/src/room_layout.cpp -o CMakeFiles/localiser.dir/__/src/room_layout.cpp.s
+
 generated/CMakeFiles/localiser.dir/home/usuario/robocomp/classes/rapplication/rapplication.cpp.o: generated/CMakeFiles/localiser.dir/flags.make
 generated/CMakeFiles/localiser.dir/home/usuario/robocomp/classes/rapplication/rapplication.cpp.o: /home/usuario/robocomp/classes/rapplication/rapplication.cpp
 generated/CMakeFiles/localiser.dir/home/usuario/robocomp/classes/rapplication/rapplication.cpp.o: generated/CMakeFiles/localiser.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/usuario/Robotica_G6/Practica4/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_14) "Building CXX object generated/CMakeFiles/localiser.dir/home/usuario/robocomp/classes/rapplication/rapplication.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/usuario/Robotica_G6/Practica4/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_15) "Building CXX object generated/CMakeFiles/localiser.dir/home/usuario/robocomp/classes/rapplication/rapplication.cpp.o"
 	cd /home/usuario/Robotica_G6/Practica4/build/generated && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT generated/CMakeFiles/localiser.dir/home/usuario/robocomp/classes/rapplication/rapplication.cpp.o -MF CMakeFiles/localiser.dir/home/usuario/robocomp/classes/rapplication/rapplication.cpp.o.d -o CMakeFiles/localiser.dir/home/usuario/robocomp/classes/rapplication/rapplication.cpp.o -c /home/usuario/robocomp/classes/rapplication/rapplication.cpp
 
 generated/CMakeFiles/localiser.dir/home/usuario/robocomp/classes/rapplication/rapplication.cpp.i: cmake_force
@@ -222,7 +236,7 @@ generated/CMakeFiles/localiser.dir/home/usuario/robocomp/classes/rapplication/ra
 generated/CMakeFiles/localiser.dir/home/usuario/robocomp/classes/sigwatch/sigwatch.cpp.o: generated/CMakeFiles/localiser.dir/flags.make
 generated/CMakeFiles/localiser.dir/home/usuario/robocomp/classes/sigwatch/sigwatch.cpp.o: /home/usuario/robocomp/classes/sigwatch/sigwatch.cpp
 generated/CMakeFiles/localiser.dir/home/usuario/robocomp/classes/sigwatch/sigwatch.cpp.o: generated/CMakeFiles/localiser.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/usuario/Robotica_G6/Practica4/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_15) "Building CXX object generated/CMakeFiles/localiser.dir/home/usuario/robocomp/classes/sigwatch/sigwatch.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/usuario/Robotica_G6/Practica4/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_16) "Building CXX object generated/CMakeFiles/localiser.dir/home/usuario/robocomp/classes/sigwatch/sigwatch.cpp.o"
 	cd /home/usuario/Robotica_G6/Practica4/build/generated && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT generated/CMakeFiles/localiser.dir/home/usuario/robocomp/classes/sigwatch/sigwatch.cpp.o -MF CMakeFiles/localiser.dir/home/usuario/robocomp/classes/sigwatch/sigwatch.cpp.o.d -o CMakeFiles/localiser.dir/home/usuario/robocomp/classes/sigwatch/sigwatch.cpp.o -c /home/usuario/robocomp/classes/sigwatch/sigwatch.cpp
 
 generated/CMakeFiles/localiser.dir/home/usuario/robocomp/classes/sigwatch/sigwatch.cpp.i: cmake_force
@@ -236,7 +250,7 @@ generated/CMakeFiles/localiser.dir/home/usuario/robocomp/classes/sigwatch/sigwat
 generated/CMakeFiles/localiser.dir/home/usuario/robocomp/classes/grafcetStep/GRAFCETStep.cpp.o: generated/CMakeFiles/localiser.dir/flags.make
 generated/CMakeFiles/localiser.dir/home/usuario/robocomp/classes/grafcetStep/GRAFCETStep.cpp.o: /home/usuario/robocomp/classes/grafcetStep/GRAFCETStep.cpp
 generated/CMakeFiles/localiser.dir/home/usuario/robocomp/classes/grafcetStep/GRAFCETStep.cpp.o: generated/CMakeFiles/localiser.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/usuario/Robotica_G6/Practica4/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_16) "Building CXX object generated/CMakeFiles/localiser.dir/home/usuario/robocomp/classes/grafcetStep/GRAFCETStep.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/usuario/Robotica_G6/Practica4/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_17) "Building CXX object generated/CMakeFiles/localiser.dir/home/usuario/robocomp/classes/grafcetStep/GRAFCETStep.cpp.o"
 	cd /home/usuario/Robotica_G6/Practica4/build/generated && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT generated/CMakeFiles/localiser.dir/home/usuario/robocomp/classes/grafcetStep/GRAFCETStep.cpp.o -MF CMakeFiles/localiser.dir/home/usuario/robocomp/classes/grafcetStep/GRAFCETStep.cpp.o.d -o CMakeFiles/localiser.dir/home/usuario/robocomp/classes/grafcetStep/GRAFCETStep.cpp.o -c /home/usuario/robocomp/classes/grafcetStep/GRAFCETStep.cpp
 
 generated/CMakeFiles/localiser.dir/home/usuario/robocomp/classes/grafcetStep/GRAFCETStep.cpp.i: cmake_force
@@ -250,7 +264,7 @@ generated/CMakeFiles/localiser.dir/home/usuario/robocomp/classes/grafcetStep/GRA
 generated/CMakeFiles/localiser.dir/home/usuario/robocomp/classes/ConfigLoader/ConfigLoader.cpp.o: generated/CMakeFiles/localiser.dir/flags.make
 generated/CMakeFiles/localiser.dir/home/usuario/robocomp/classes/ConfigLoader/ConfigLoader.cpp.o: /home/usuario/robocomp/classes/ConfigLoader/ConfigLoader.cpp
 generated/CMakeFiles/localiser.dir/home/usuario/robocomp/classes/ConfigLoader/ConfigLoader.cpp.o: generated/CMakeFiles/localiser.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/usuario/Robotica_G6/Practica4/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_17) "Building CXX object generated/CMakeFiles/localiser.dir/home/usuario/robocomp/classes/ConfigLoader/ConfigLoader.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/usuario/Robotica_G6/Practica4/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_18) "Building CXX object generated/CMakeFiles/localiser.dir/home/usuario/robocomp/classes/ConfigLoader/ConfigLoader.cpp.o"
 	cd /home/usuario/Robotica_G6/Practica4/build/generated && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT generated/CMakeFiles/localiser.dir/home/usuario/robocomp/classes/ConfigLoader/ConfigLoader.cpp.o -MF CMakeFiles/localiser.dir/home/usuario/robocomp/classes/ConfigLoader/ConfigLoader.cpp.o.d -o CMakeFiles/localiser.dir/home/usuario/robocomp/classes/ConfigLoader/ConfigLoader.cpp.o -c /home/usuario/robocomp/classes/ConfigLoader/ConfigLoader.cpp
 
 generated/CMakeFiles/localiser.dir/home/usuario/robocomp/classes/ConfigLoader/ConfigLoader.cpp.i: cmake_force
@@ -264,7 +278,7 @@ generated/CMakeFiles/localiser.dir/home/usuario/robocomp/classes/ConfigLoader/Co
 generated/CMakeFiles/localiser.dir/main.cpp.o: generated/CMakeFiles/localiser.dir/flags.make
 generated/CMakeFiles/localiser.dir/main.cpp.o: /home/usuario/Robotica_G6/Practica4/generated/main.cpp
 generated/CMakeFiles/localiser.dir/main.cpp.o: generated/CMakeFiles/localiser.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/usuario/Robotica_G6/Practica4/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_18) "Building CXX object generated/CMakeFiles/localiser.dir/main.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/usuario/Robotica_G6/Practica4/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_19) "Building CXX object generated/CMakeFiles/localiser.dir/main.cpp.o"
 	cd /home/usuario/Robotica_G6/Practica4/build/generated && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT generated/CMakeFiles/localiser.dir/main.cpp.o -MF CMakeFiles/localiser.dir/main.cpp.o.d -o CMakeFiles/localiser.dir/main.cpp.o -c /home/usuario/Robotica_G6/Practica4/generated/main.cpp
 
 generated/CMakeFiles/localiser.dir/main.cpp.i: cmake_force
@@ -278,7 +292,7 @@ generated/CMakeFiles/localiser.dir/main.cpp.s: cmake_force
 generated/CMakeFiles/localiser.dir/genericworker.cpp.o: generated/CMakeFiles/localiser.dir/flags.make
 generated/CMakeFiles/localiser.dir/genericworker.cpp.o: /home/usuario/Robotica_G6/Practica4/generated/genericworker.cpp
 generated/CMakeFiles/localiser.dir/genericworker.cpp.o: generated/CMakeFiles/localiser.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/usuario/Robotica_G6/Practica4/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_19) "Building CXX object generated/CMakeFiles/localiser.dir/genericworker.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/usuario/Robotica_G6/Practica4/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_20) "Building CXX object generated/CMakeFiles/localiser.dir/genericworker.cpp.o"
 	cd /home/usuario/Robotica_G6/Practica4/build/generated && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT generated/CMakeFiles/localiser.dir/genericworker.cpp.o -MF CMakeFiles/localiser.dir/genericworker.cpp.o.d -o CMakeFiles/localiser.dir/genericworker.cpp.o -c /home/usuario/Robotica_G6/Practica4/generated/genericworker.cpp
 
 generated/CMakeFiles/localiser.dir/genericworker.cpp.i: cmake_force
@@ -292,7 +306,7 @@ generated/CMakeFiles/localiser.dir/genericworker.cpp.s: cmake_force
 generated/CMakeFiles/localiser.dir/Lidar3D.cpp.o: generated/CMakeFiles/localiser.dir/flags.make
 generated/CMakeFiles/localiser.dir/Lidar3D.cpp.o: generated/Lidar3D.cpp
 generated/CMakeFiles/localiser.dir/Lidar3D.cpp.o: generated/CMakeFiles/localiser.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/usuario/Robotica_G6/Practica4/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_20) "Building CXX object generated/CMakeFiles/localiser.dir/Lidar3D.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/usuario/Robotica_G6/Practica4/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_21) "Building CXX object generated/CMakeFiles/localiser.dir/Lidar3D.cpp.o"
 	cd /home/usuario/Robotica_G6/Practica4/build/generated && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT generated/CMakeFiles/localiser.dir/Lidar3D.cpp.o -MF CMakeFiles/localiser.dir/Lidar3D.cpp.o.d -o CMakeFiles/localiser.dir/Lidar3D.cpp.o -c /home/usuario/Robotica_G6/Practica4/build/generated/Lidar3D.cpp
 
 generated/CMakeFiles/localiser.dir/Lidar3D.cpp.i: cmake_force
@@ -306,7 +320,7 @@ generated/CMakeFiles/localiser.dir/Lidar3D.cpp.s: cmake_force
 generated/CMakeFiles/localiser.dir/GenericBase.cpp.o: generated/CMakeFiles/localiser.dir/flags.make
 generated/CMakeFiles/localiser.dir/GenericBase.cpp.o: generated/GenericBase.cpp
 generated/CMakeFiles/localiser.dir/GenericBase.cpp.o: generated/CMakeFiles/localiser.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/usuario/Robotica_G6/Practica4/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_21) "Building CXX object generated/CMakeFiles/localiser.dir/GenericBase.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/usuario/Robotica_G6/Practica4/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_22) "Building CXX object generated/CMakeFiles/localiser.dir/GenericBase.cpp.o"
 	cd /home/usuario/Robotica_G6/Practica4/build/generated && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT generated/CMakeFiles/localiser.dir/GenericBase.cpp.o -MF CMakeFiles/localiser.dir/GenericBase.cpp.o.d -o CMakeFiles/localiser.dir/GenericBase.cpp.o -c /home/usuario/Robotica_G6/Practica4/build/generated/GenericBase.cpp
 
 generated/CMakeFiles/localiser.dir/GenericBase.cpp.i: cmake_force
@@ -320,7 +334,7 @@ generated/CMakeFiles/localiser.dir/GenericBase.cpp.s: cmake_force
 generated/CMakeFiles/localiser.dir/Person.cpp.o: generated/CMakeFiles/localiser.dir/flags.make
 generated/CMakeFiles/localiser.dir/Person.cpp.o: generated/Person.cpp
 generated/CMakeFiles/localiser.dir/Person.cpp.o: generated/CMakeFiles/localiser.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/usuario/Robotica_G6/Practica4/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_22) "Building CXX object generated/CMakeFiles/localiser.dir/Person.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/usuario/Robotica_G6/Practica4/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_23) "Building CXX object generated/CMakeFiles/localiser.dir/Person.cpp.o"
 	cd /home/usuario/Robotica_G6/Practica4/build/generated && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT generated/CMakeFiles/localiser.dir/Person.cpp.o -MF CMakeFiles/localiser.dir/Person.cpp.o.d -o CMakeFiles/localiser.dir/Person.cpp.o -c /home/usuario/Robotica_G6/Practica4/build/generated/Person.cpp
 
 generated/CMakeFiles/localiser.dir/Person.cpp.i: cmake_force
@@ -334,7 +348,7 @@ generated/CMakeFiles/localiser.dir/Person.cpp.s: cmake_force
 generated/CMakeFiles/localiser.dir/VisualElements.cpp.o: generated/CMakeFiles/localiser.dir/flags.make
 generated/CMakeFiles/localiser.dir/VisualElements.cpp.o: generated/VisualElements.cpp
 generated/CMakeFiles/localiser.dir/VisualElements.cpp.o: generated/CMakeFiles/localiser.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/usuario/Robotica_G6/Practica4/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_23) "Building CXX object generated/CMakeFiles/localiser.dir/VisualElements.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/usuario/Robotica_G6/Practica4/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_24) "Building CXX object generated/CMakeFiles/localiser.dir/VisualElements.cpp.o"
 	cd /home/usuario/Robotica_G6/Practica4/build/generated && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT generated/CMakeFiles/localiser.dir/VisualElements.cpp.o -MF CMakeFiles/localiser.dir/VisualElements.cpp.o.d -o CMakeFiles/localiser.dir/VisualElements.cpp.o -c /home/usuario/Robotica_G6/Practica4/build/generated/VisualElements.cpp
 
 generated/CMakeFiles/localiser.dir/VisualElements.cpp.i: cmake_force
@@ -348,7 +362,7 @@ generated/CMakeFiles/localiser.dir/VisualElements.cpp.s: cmake_force
 generated/CMakeFiles/localiser.dir/Camera360RGB.cpp.o: generated/CMakeFiles/localiser.dir/flags.make
 generated/CMakeFiles/localiser.dir/Camera360RGB.cpp.o: generated/Camera360RGB.cpp
 generated/CMakeFiles/localiser.dir/Camera360RGB.cpp.o: generated/CMakeFiles/localiser.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/usuario/Robotica_G6/Practica4/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_24) "Building CXX object generated/CMakeFiles/localiser.dir/Camera360RGB.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/usuario/Robotica_G6/Practica4/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_25) "Building CXX object generated/CMakeFiles/localiser.dir/Camera360RGB.cpp.o"
 	cd /home/usuario/Robotica_G6/Practica4/build/generated && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT generated/CMakeFiles/localiser.dir/Camera360RGB.cpp.o -MF CMakeFiles/localiser.dir/Camera360RGB.cpp.o.d -o CMakeFiles/localiser.dir/Camera360RGB.cpp.o -c /home/usuario/Robotica_G6/Practica4/build/generated/Camera360RGB.cpp
 
 generated/CMakeFiles/localiser.dir/Camera360RGB.cpp.i: cmake_force
@@ -362,7 +376,7 @@ generated/CMakeFiles/localiser.dir/Camera360RGB.cpp.s: cmake_force
 generated/CMakeFiles/localiser.dir/OmniRobot.cpp.o: generated/CMakeFiles/localiser.dir/flags.make
 generated/CMakeFiles/localiser.dir/OmniRobot.cpp.o: generated/OmniRobot.cpp
 generated/CMakeFiles/localiser.dir/OmniRobot.cpp.o: generated/CMakeFiles/localiser.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/usuario/Robotica_G6/Practica4/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_25) "Building CXX object generated/CMakeFiles/localiser.dir/OmniRobot.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/usuario/Robotica_G6/Practica4/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_26) "Building CXX object generated/CMakeFiles/localiser.dir/OmniRobot.cpp.o"
 	cd /home/usuario/Robotica_G6/Practica4/build/generated && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT generated/CMakeFiles/localiser.dir/OmniRobot.cpp.o -MF CMakeFiles/localiser.dir/OmniRobot.cpp.o.d -o CMakeFiles/localiser.dir/OmniRobot.cpp.o -c /home/usuario/Robotica_G6/Practica4/build/generated/OmniRobot.cpp
 
 generated/CMakeFiles/localiser.dir/OmniRobot.cpp.i: cmake_force
@@ -381,6 +395,7 @@ localiser_OBJECTS = \
 "CMakeFiles/localiser.dir/__/src/simple_dwa.cpp.o" \
 "CMakeFiles/localiser.dir/__/src/localizer.cpp.o" \
 "CMakeFiles/localiser.dir/__/src/corner_detector.cpp.o" \
+"CMakeFiles/localiser.dir/__/src/room_layout.cpp.o" \
 "CMakeFiles/localiser.dir/home/usuario/robocomp/classes/rapplication/rapplication.cpp.o" \
 "CMakeFiles/localiser.dir/home/usuario/robocomp/classes/sigwatch/sigwatch.cpp.o" \
 "CMakeFiles/localiser.dir/home/usuario/robocomp/classes/grafcetStep/GRAFCETStep.cpp.o" \
@@ -403,6 +418,7 @@ localiser_EXTERNAL_OBJECTS =
 /home/usuario/Robotica_G6/Practica4/bin/localiser: generated/CMakeFiles/localiser.dir/__/src/simple_dwa.cpp.o
 /home/usuario/Robotica_G6/Practica4/bin/localiser: generated/CMakeFiles/localiser.dir/__/src/localizer.cpp.o
 /home/usuario/Robotica_G6/Practica4/bin/localiser: generated/CMakeFiles/localiser.dir/__/src/corner_detector.cpp.o
+/home/usuario/Robotica_G6/Practica4/bin/localiser: generated/CMakeFiles/localiser.dir/__/src/room_layout.cpp.o
 /home/usuario/Robotica_G6/Practica4/bin/localiser: generated/CMakeFiles/localiser.dir/home/usuario/robocomp/classes/rapplication/rapplication.cpp.o
 /home/usuario/Robotica_G6/Practica4/bin/localiser: generated/CMakeFiles/localiser.dir/home/usuario/robocomp/classes/sigwatch/sigwatch.cpp.o
 /home/usuario/Robotica_G6/Practica4/bin/localiser: generated/CMakeFiles/localiser.dir/home/usuario/robocomp/classes/grafcetStep/GRAFCETStep.cpp.o
@@ -430,7 +446,7 @@ localiser_EXTERNAL_OBJECTS =
 /home/usuario/Robotica_G6/Practica4/bin/localiser: /usr/lib/x86_64-linux-gnu/libOpenGL.so
 /home/usuario/Robotica_G6/Practica4/bin/localiser: /usr/lib/x86_64-linux-gnu/libQt6Core.so.6.10.2
 /home/usuario/Robotica_G6/Practica4/bin/localiser: generated/CMakeFiles/localiser.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/usuario/Robotica_G6/Practica4/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_26) "Linking CXX executable /home/usuario/Robotica_G6/Practica4/bin/localiser"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/usuario/Robotica_G6/Practica4/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_27) "Linking CXX executable /home/usuario/Robotica_G6/Practica4/bin/localiser"
 	cd /home/usuario/Robotica_G6/Practica4/build/generated && $(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/localiser.dir/link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.

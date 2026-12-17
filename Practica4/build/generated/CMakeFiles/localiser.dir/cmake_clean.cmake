@@ -21,6 +21,8 @@ file(REMOVE_RECURSE
   "CMakeFiles/localiser.dir/__/src/corner_detector.cpp.o.d"
   "CMakeFiles/localiser.dir/__/src/localizer.cpp.o"
   "CMakeFiles/localiser.dir/__/src/localizer.cpp.o.d"
+  "CMakeFiles/localiser.dir/__/src/room_layout.cpp.o"
+  "CMakeFiles/localiser.dir/__/src/room_layout.cpp.o.d"
   "CMakeFiles/localiser.dir/__/src/simple_dwa.cpp.o"
   "CMakeFiles/localiser.dir/__/src/simple_dwa.cpp.o.d"
   "CMakeFiles/localiser.dir/__/src/specificworker.cpp.o"

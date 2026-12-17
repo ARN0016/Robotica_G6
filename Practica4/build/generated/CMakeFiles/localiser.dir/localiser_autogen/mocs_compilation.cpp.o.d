@@ -1446,6 +1446,8 @@ generated/CMakeFiles/localiser.dir/localiser_autogen/mocs_compilation.cpp.o: \
  /home/usuario/Robotica_G6/Practica4/build/generated/localiser_autogen/VNU7RW3YIC/../../../../src/simple_dwa.h \
  /home/usuario/Robotica_G6/Practica4/build/generated/localiser_autogen/VNU7RW3YIC/../../../../src/localization_types.h \
  /home/usuario/Robotica_G6/Practica4/build/generated/localiser_autogen/VNU7RW3YIC/../../../../src/corner_detector.h \
+ /home/usuario/Robotica_G6/Practica4/build/generated/localiser_autogen/VNU7RW3YIC/../../../../src/localizer.h \
+ /home/usuario/Robotica_G6/Practica4/build/generated/localiser_autogen/VNU7RW3YIC/../../../../src/room_layout.h \
  /home/usuario/Robotica_G6/Practica4/build/generated/localiser_autogen/4B7W4TDGLD/moc_abstract_graphic_viewer.cpp \
  /home/usuario/Robotica_G6/Practica4/build/generated/localiser_autogen/4B7W4TDGLD/../../../../../../robocomp/classes/abstract_graphic_viewer/abstract_graphic_viewer.h \
  /home/usuario/Robotica_G6/Practica4/build/generated/localiser_autogen/UITLZZOD3R/moc_GRAFCETStep.cpp \

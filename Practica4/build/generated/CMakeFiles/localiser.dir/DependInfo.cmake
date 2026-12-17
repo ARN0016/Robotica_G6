@@ -17,6 +17,7 @@ set(CMAKE_DEPENDS_DEPENDENCY_FILES
   "/home/usuario/Robotica_G6/Practica4/build/generated/VisualElements.cpp" "generated/CMakeFiles/localiser.dir/VisualElements.cpp.o" "gcc" "generated/CMakeFiles/localiser.dir/VisualElements.cpp.o.d"
   "/home/usuario/Robotica_G6/Practica4/src/corner_detector.cpp" "generated/CMakeFiles/localiser.dir/__/src/corner_detector.cpp.o" "gcc" "generated/CMakeFiles/localiser.dir/__/src/corner_detector.cpp.o.d"
   "/home/usuario/Robotica_G6/Practica4/src/localizer.cpp" "generated/CMakeFiles/localiser.dir/__/src/localizer.cpp.o" "gcc" "generated/CMakeFiles/localiser.dir/__/src/localizer.cpp.o.d"
+  "/home/usuario/Robotica_G6/Practica4/src/room_layout.cpp" "generated/CMakeFiles/localiser.dir/__/src/room_layout.cpp.o" "gcc" "generated/CMakeFiles/localiser.dir/__/src/room_layout.cpp.o.d"
   "/home/usuario/Robotica_G6/Practica4/src/simple_dwa.cpp" "generated/CMakeFiles/localiser.dir/__/src/simple_dwa.cpp.o" "gcc" "generated/CMakeFiles/localiser.dir/__/src/simple_dwa.cpp.o.d"
   "/home/usuario/Robotica_G6/Practica4/src/specificworker.cpp" "generated/CMakeFiles/localiser.dir/__/src/specificworker.cpp.o" "gcc" "generated/CMakeFiles/localiser.dir/__/src/specificworker.cpp.o.d"
   "/home/usuario/Robotica_G6/Practica4/generated/genericworker.cpp" "generated/CMakeFiles/localiser.dir/genericworker.cpp.o" "gcc" "generated/CMakeFiles/localiser.dir/genericworker.cpp.o.d"

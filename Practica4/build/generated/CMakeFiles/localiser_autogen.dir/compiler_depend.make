@@ -19,6 +19,8 @@ generated/localiser_autogen/timestamp: generated/Camera360RGB.h \
   /home/usuario/Robotica_G6/Practica4/src/localizer.cpp \
   /home/usuario/Robotica_G6/Practica4/src/localizer.h \
   /home/usuario/Robotica_G6/Practica4/src/mainUI.ui \
+  /home/usuario/Robotica_G6/Practica4/src/room_layout.cpp \
+  /home/usuario/Robotica_G6/Practica4/src/room_layout.h \
   /home/usuario/Robotica_G6/Practica4/src/simple_dwa.cpp \
   /home/usuario/Robotica_G6/Practica4/src/simple_dwa.h \
   /home/usuario/Robotica_G6/Practica4/src/specificworker.cpp \
@@ -1606,8 +1608,6 @@ generated/localiser_autogen/timestamp: generated/Camera360RGB.h \
 
 /usr/lib/x86_64-linux-gnu/cmake/Qt6OpenGL/Qt6OpenGLTargets.cmake:
 
-/usr/lib/x86_64-linux-gnu/cmake/Qt6OpenGL/Qt6OpenGLTargets-none.cmake:
-
 /usr/lib/x86_64-linux-gnu/cmake/Qt6OpenGL/Qt6OpenGLConfigVersionImpl.cmake:
 
 /usr/lib/x86_64-linux-gnu/cmake/Qt6GuiTools/Qt6GuiToolsConfigVersionImpl.cmake:
@@ -1950,12 +1950,6 @@ generated/localiser_autogen/timestamp: generated/Camera360RGB.h \
 
 /usr/include/x86_64-linux-gnu/qt6/QtStateMachine/QState:
 
-/usr/include/features.h:
-
-/usr/lib/x86_64-linux-gnu/cmake/Qt6Widgets/Qt6WidgetsPlugins.cmake:
-
-/usr/include/eigen3/Eigen/src/Geometry/Hyperplane.h:
-
 /usr/lib/gcc/x86_64-linux-gnu/15/include/avx512bitalgvlintrin.h:
 
 /usr/include/eigen3/Eigen/src/plugins/IndexedViewMethods.h:
@@ -2003,6 +1997,12 @@ generated/localiser_autogen/timestamp: generated/Camera360RGB.h \
 /usr/include/eigen3/Eigen/src/Geometry/ParametrizedLine.h:
 
 /usr/include/c++/15/bits/exception.h:
+
+/usr/lib/x86_64-linux-gnu/cmake/Qt6Widgets/Qt6WidgetsPlugins.cmake:
+
+/usr/include/eigen3/Eigen/src/Geometry/Hyperplane.h:
+
+/usr/include/features.h:
 
 /usr/include/x86_64-linux-gnu/qt6/QtCore/qlatin1stringmatcher.h:
 
@@ -2106,8 +2106,6 @@ generated/localiser_autogen/timestamp: generated/Camera360RGB.h \
 
 /usr/include/eigen3/Eigen/src/Core/Ref.h:
 
-/usr/include/eigen3/Eigen/src/Core/Redux.h:
-
 /usr/include/eigen3/Eigen/src/Core/Random.h:
 
 /usr/include/eigen3/Eigen/src/SVD/UpperBidiagonalization.h:
@@ -2145,12 +2143,6 @@ generated/localiser_autogen/timestamp: generated/Camera360RGB.h \
 /usr/include/eigen3/Eigen/src/Core/IO.h:
 
 /usr/include/x86_64-linux-gnu/qt6/QtCore/qendian.h:
-
-/usr/lib/x86_64-linux-gnu/cmake/Qt6/FindWrapAtomic.cmake:
-
-/usr/include/features-time64.h:
-
-/usr/include/x86_64-linux-gnu/bits/types/locale_t.h:
 
 /usr/include/eigen3/Eigen/src/Core/GenericPacketMath.h:
 
@@ -2406,6 +2398,8 @@ generated/OmniRobot.h:
 
 /usr/include/asm-generic/bitsperlong.h:
 
+/home/usuario/Robotica_G6/Practica4/src/room_layout.h:
+
 /usr/lib/gcc/x86_64-linux-gnu/15/include/amxcomplexintrin.h:
 
 /usr/include/c++/15/ext/aligned_buffer.h:
@@ -2486,11 +2480,17 @@ generated/OmniRobot.h:
 
 /usr/include/c++/15/cctype:
 
-/usr/include/eigen3/Eigen/src/Core/BandMatrix.h:
+/usr/include/eigen3/Eigen/src/Core/util/DisableStupidWarnings.h:
 
 /usr/include/asm-generic/errno-base.h:
 
-/usr/include/eigen3/Eigen/src/Core/util/DisableStupidWarnings.h:
+/usr/include/eigen3/Eigen/src/Core/products/SelfadjointRank2Update.h:
+
+/usr/include/c++/15/bits/version.h:
+
+/usr/include/c++/15/iostream:
+
+/usr/include/eigen3/Eigen/src/Core/BandMatrix.h:
 
 /usr/include/IceUtil/ThreadException.h:
 
@@ -2660,10 +2660,6 @@ generated/OmniRobot.h:
 
 /usr/include/Ice/Protocol.h:
 
-/usr/include/eigen3/Eigen/src/Core/products/SelfadjointRank2Update.h:
-
-/usr/include/c++/15/bits/version.h:
-
 /usr/include/c++/15/numeric:
 
 /usr/include/c++/15/bits/concept_check.h:
@@ -2695,6 +2691,10 @@ generated/OmniRobot.h:
 /usr/include/c++/15/version:
 
 /usr/include/c++/15/compare:
+
+/usr/include/x86_64-linux-gnu/qt6/QtGui/qwindowdefs.h:
+
+/usr/include/x86_64-linux-gnu/qt6/QtGui/qmatrix4x4.h:
 
 /usr/include/c++/15/bits/cxxabi_forced.h:
 
@@ -2752,6 +2752,36 @@ generated/GenericBase.h:
 
 /usr/include/Ice/OutputStream.h:
 
+/usr/include/c++/15/limits:
+
+/usr/local/include/toml++/impl/std_string.hpp:
+
+/usr/include/x86_64-linux-gnu/asm/unistd.h:
+
+/usr/include/x86_64-linux-gnu/qt6/QtGui/qpaintdevicewindow.h:
+
+/usr/include/c++/15/bits/ostream.tcc:
+
+/usr/lib/gcc/x86_64-linux-gnu/15/include/cmpccxaddintrin.h:
+
+/usr/include/eigen3/Eigen/src/Geometry/RotationBase.h:
+
+/usr/include/x86_64-linux-gnu/qt6/QtCore/qpromise.h:
+
+/usr/include/c++/15/bits/nested_exception.h:
+
+/usr/include/eigen3/Eigen/src/plugins/CommonCwiseBinaryOps.h:
+
+/usr/include/c++/15/bits/memoryfwd.h:
+
+/usr/include/eigen3/Eigen/src/Core/CommaInitializer.h:
+
+/usr/include/c++/15/iomanip:
+
+/usr/include/c++/15/cstdint:
+
+/usr/include/c++/15/bits/shared_ptr.h:
+
 /usr/local/include/toml++/impl/key.hpp:
 
 /usr/include/x86_64-linux-gnu/qt6/QtWidgets/qscrollbar.h:
@@ -2798,6 +2828,20 @@ generated/GenericBase.h:
 
 /usr/include/c++/15/bits/basic_string.h:
 
+/usr/include/eigen3/Eigen/src/Core/Redux.h:
+
+/usr/include/eigen3/Eigen/src/Eigenvalues/SelfAdjointEigenSolver.h:
+
+/usr/include/x86_64-linux-gnu/bits/types/stack_t.h:
+
+/usr/include/x86_64-linux-gnu/qt6/QtGui/qopenglcontext.h:
+
+/usr/include/Ice/ConnectionIF.h:
+
+/usr/include/x86_64-linux-gnu/qt6/QtCore/qurl.h:
+
+/usr/include/c++/15/bits/atomic_base.h:
+
 /usr/include/IceUtil/Handle.h:
 
 /usr/include/eigen3/Eigen/src/Core/DenseCoeffsBase.h:
@@ -2832,9 +2876,15 @@ generated/Person.h:
 
 /usr/include/x86_64-linux-gnu/qt6/QtGui/qundostack.h:
 
-/usr/include/x86_64-linux-gnu/qt6/QtWidgets/QScrollBar:
+/usr/lib/x86_64-linux-gnu/cmake/Qt6OpenGL/Qt6OpenGLTargets-none.cmake:
 
-/home/usuario/robocomp/classes/rapplication/rapplication.cpp:
+/home/usuario/Robotica_G6/Practica4/src/room_layout.cpp:
+
+/usr/local/include/toml++/impl/unicode.hpp:
+
+/usr/include/c++/15/concepts:
+
+/usr/include/c++/15/bits/list.tcc:
 
 /usr/include/eigen3/Eigen/src/Core/products/GeneralMatrixMatrixTriangular.h:
 
@@ -2870,23 +2920,17 @@ generated/localiser_autogen/moc_predefs.h:
 
 /usr/include/Ice/Identity.h:
 
-/usr/include/eigen3/Eigen/src/plugins/ArrayCwiseUnaryOps.h:
+/usr/include/IceUtil/MutexProtocol.h:
 
-/home/usuario/Robotica_G6/Practica4/src/specificworker.cpp:
+/usr/lib/gcc/x86_64-linux-gnu/15/include/shaintrin.h:
+
+/home/usuario/Robotica_G6/Practica4/generated/main.cpp:
+
+/usr/include/x86_64-linux-gnu/qt6/QtCore/qrunnable.h:
 
 /usr/include/eigen3/Eigen/src/Core/DenseStorage.h:
 
 /usr/include/Ice/InstanceF.h:
-
-/usr/include/c++/15/limits:
-
-/usr/local/include/toml++/impl/std_string.hpp:
-
-/usr/include/x86_64-linux-gnu/asm/unistd.h:
-
-/usr/include/x86_64-linux-gnu/qt6/QtGui/qpaintdevicewindow.h:
-
-/usr/include/c++/15/bits/ostream.tcc:
 
 /usr/include/Ice/EndpointTypes.h:
 
@@ -2928,16 +2972,6 @@ generated/Camera360RGB.h:
 
 /home/usuario/Robotica_G6/Practica4/generated/genericworker.h:
 
-/usr/include/c++/15/backward/auto_ptr.h:
-
-/usr/include/c++/15/bits/exception_defines.h:
-
-/usr/include/x86_64-linux-gnu/qt6/QtCore/quuid.h:
-
-/usr/include/x86_64-linux-gnu/qt6/QtGui/qeventpoint.h:
-
-/usr/include/c++/15/bits/stl_heap.h:
-
 /usr/include/Ice/Proxy.h:
 
 /usr/include/eigen3/Eigen/src/Core/util/StaticAssert.h:
@@ -2970,6 +3004,14 @@ generated/Camera360RGB.h:
 
 /usr/include/c++/15/bits/formatfwd.h:
 
+/usr/include/eigen3/Eigen/src/plugins/ArrayCwiseUnaryOps.h:
+
+/home/usuario/Robotica_G6/Practica4/src/specificworker.cpp:
+
+/usr/include/x86_64-linux-gnu/qt6/QtWidgets/QScrollBar:
+
+/home/usuario/robocomp/classes/rapplication/rapplication.cpp:
+
 /home/usuario/robocomp/classes/rapplication/rapplication.h:
 
 /usr/lib/gcc/x86_64-linux-gnu/15/include/avx10_2-512satcvtintrin.h:
@@ -2981,18 +3023,6 @@ generated/Camera360RGB.h:
 /usr/include/Ice/Exception.h:
 
 /usr/include/x86_64-linux-gnu/qt6/QtCore/qfiledevice.h:
-
-/usr/include/eigen3/Eigen/src/Eigenvalues/SelfAdjointEigenSolver.h:
-
-/usr/include/x86_64-linux-gnu/bits/types/stack_t.h:
-
-/usr/include/x86_64-linux-gnu/qt6/QtGui/qopenglcontext.h:
-
-/usr/include/Ice/ConnectionIF.h:
-
-/usr/include/x86_64-linux-gnu/qt6/QtCore/qurl.h:
-
-/usr/include/c++/15/bits/atomic_base.h:
 
 /usr/include/x86_64-linux-gnu/bits/types/struct_sched_param.h:
 
@@ -3022,6 +3052,26 @@ generated/Camera360RGB.h:
 
 /usr/include/x86_64-linux-gnu/bits/siginfo-consts-arch.h:
 
+/usr/include/x86_64-linux-gnu/qt6/QtCore/qtnoop.h:
+
+/usr/include/c++/15/pstl/execution_defs.h:
+
+/usr/include/eigen3/Eigen/src/Core/Block.h:
+
+/usr/include/x86_64-linux-gnu/qt6/QtCore/q17memory.h:
+
+/usr/include/x86_64-linux-gnu/qt6/QtCore/qline.h:
+
+/usr/include/x86_64-linux-gnu/qt6/QtGui/qpainterpath.h:
+
+/usr/include/x86_64-linux-gnu/qt6/QtGui/qregion.h:
+
+/usr/include/Ice/FactoryTableInit.h:
+
+/usr/include/Ice/BuiltinSequences.h:
+
+/usr/include/x86_64-linux-gnu/qt6/QtCore/qobject.h:
+
 /usr/include/eigen3/Eigen/src/Core/arch/SSE/MathFunctions.h:
 
 /usr/include/c++/15/bits/stl_map.h:
@@ -3047,46 +3097,6 @@ generated/VisualElements.h:
 /usr/include/x86_64-linux-gnu/qt6/QtCore/qbytearray.h:
 
 /usr/include/x86_64-linux-gnu/bits/pthreadtypes-arch.h:
-
-/usr/include/x86_64-linux-gnu/qt6/QtCore/qtnoop.h:
-
-/usr/include/c++/15/pstl/execution_defs.h:
-
-/usr/include/eigen3/Eigen/src/Core/Block.h:
-
-/usr/include/x86_64-linux-gnu/qt6/QtCore/q17memory.h:
-
-/usr/include/x86_64-linux-gnu/qt6/QtCore/qline.h:
-
-/usr/include/x86_64-linux-gnu/qt6/QtGui/qpainterpath.h:
-
-/usr/include/x86_64-linux-gnu/qt6/QtGui/qregion.h:
-
-/usr/include/Ice/BuiltinSequences.h:
-
-/usr/include/x86_64-linux-gnu/qt6/QtCore/qobject.h:
-
-/usr/include/Ice/FactoryTableInit.h:
-
-/usr/lib/gcc/x86_64-linux-gnu/15/include/cmpccxaddintrin.h:
-
-/usr/include/eigen3/Eigen/src/Geometry/RotationBase.h:
-
-/usr/include/x86_64-linux-gnu/qt6/QtCore/qpromise.h:
-
-/usr/include/c++/15/bits/nested_exception.h:
-
-/usr/include/eigen3/Eigen/src/plugins/CommonCwiseBinaryOps.h:
-
-/usr/include/c++/15/bits/memoryfwd.h:
-
-/usr/include/eigen3/Eigen/src/Core/CommaInitializer.h:
-
-/usr/include/c++/15/iomanip:
-
-/usr/include/c++/15/cstdint:
-
-/usr/include/c++/15/bits/shared_ptr.h:
 
 /usr/include/Ice/Buffer.h:
 
@@ -3130,13 +3140,15 @@ generated/VisualElements.h:
 
 /usr/include/x86_64-linux-gnu/qt6/QtCore/qcomparehelpers.h:
 
-/usr/lib/gcc/x86_64-linux-gnu/15/include/shaintrin.h:
+/usr/include/c++/15/bits/exception_defines.h:
 
-/home/usuario/Robotica_G6/Practica4/generated/main.cpp:
+/usr/include/x86_64-linux-gnu/qt6/QtCore/quuid.h:
 
-/usr/include/x86_64-linux-gnu/qt6/QtCore/qrunnable.h:
+/usr/include/x86_64-linux-gnu/qt6/QtGui/qeventpoint.h:
 
-/usr/include/IceUtil/MutexProtocol.h:
+/usr/include/c++/15/bits/stl_heap.h:
+
+/usr/include/c++/15/backward/auto_ptr.h:
 
 /usr/include/IceUtil/PopDisableWarnings.h:
 
@@ -3162,13 +3174,17 @@ generated/VisualElements.h:
 
 /usr/include/c++/15/bits/align.h:
 
+/usr/include/eigen3/Eigen/src/Core/util/MKL_support.h:
+
+/usr/include/c++/15/debug/debug.h:
+
+/usr/include/x86_64-linux-gnu/bits/ss_flags.h:
+
 /usr/include/c++/15/bits/istream.tcc:
 
 /usr/include/c++/15/bits/allocated_ptr.h:
 
 /usr/include/locale.h:
-
-/usr/include/c++/15/iostream:
 
 /usr/lib/gcc/x86_64-linux-gnu/15/include/adxintrin.h:
 
@@ -3263,18 +3279,6 @@ generated/VisualElements.h:
 /usr/include/x86_64-linux-gnu/qt6/QtGui/qtextdocument.h:
 
 /usr/include/x86_64-linux-gnu/qt6/QtCore/qidentityproxymodel.h:
-
-/usr/include/eigen3/Eigen/src/Core/util/MKL_support.h:
-
-/usr/include/x86_64-linux-gnu/bits/ss_flags.h:
-
-/usr/include/c++/15/debug/debug.h:
-
-/usr/local/include/toml++/impl/unicode.hpp:
-
-/usr/include/c++/15/concepts:
-
-/usr/include/c++/15/bits/list.tcc:
 
 /usr/include/eigen3/Eigen/src/Geometry/Scaling.h:
 
@@ -3439,6 +3443,12 @@ generated/Lidar3D.h:
 /usr/include/x86_64-linux-gnu/qt6/QtCore/qlibrary.h:
 
 /usr/include/IceUtil/Atomic.h:
+
+/usr/lib/x86_64-linux-gnu/cmake/Qt6/FindWrapAtomic.cmake:
+
+/usr/include/features-time64.h:
+
+/usr/include/x86_64-linux-gnu/bits/types/locale_t.h:
 
 /usr/lib/gcc/x86_64-linux-gnu/15/include/lwpintrin.h:
 
@@ -3906,9 +3916,9 @@ generated/Lidar3D.h:
 
 /usr/include/x86_64-linux-gnu/qt6/QtGui/qcursor.h:
 
-/home/usuario/Robotica_G6/Practica4/src/localizer.cpp:
-
 /usr/include/x86_64-linux-gnu/qt6/QtCore/qdarwinhelpers.h:
+
+/home/usuario/Robotica_G6/Practica4/src/localizer.cpp:
 
 /usr/include/x86_64-linux-gnu/qt6/QtCore/qcontainerfwd.h:
 
@@ -3945,10 +3955,6 @@ generated/Lidar3D.h:
 /usr/include/x86_64-linux-gnu/qt6/QtCore/qdir.h:
 
 /usr/include/x86_64-linux-gnu/qt6/QtGui/qglyphrun.h:
-
-/usr/include/x86_64-linux-gnu/qt6/QtGui/qmatrix4x4.h:
-
-/usr/include/x86_64-linux-gnu/qt6/QtGui/qwindowdefs.h:
 
 /usr/include/x86_64-linux-gnu/qt6/QtCore/qdirlisting.h:
 

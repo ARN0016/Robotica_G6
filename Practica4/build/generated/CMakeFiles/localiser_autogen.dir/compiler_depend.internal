@@ -20,6 +20,8 @@
  /home/usuario/Robotica_G6/Practica4/src/localizer.cpp
  /home/usuario/Robotica_G6/Practica4/src/localizer.h
  /home/usuario/Robotica_G6/Practica4/src/mainUI.ui
+ /home/usuario/Robotica_G6/Practica4/src/room_layout.cpp
+ /home/usuario/Robotica_G6/Practica4/src/room_layout.h
  /home/usuario/Robotica_G6/Practica4/src/simple_dwa.cpp
  /home/usuario/Robotica_G6/Practica4/src/simple_dwa.h
  /home/usuario/Robotica_G6/Practica4/src/specificworker.cpp

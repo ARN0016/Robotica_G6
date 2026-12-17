@@ -8,6 +8,7 @@
   CMakeFiles/localiser.dir/__/src/simple_dwa.cpp.o \
   CMakeFiles/localiser.dir/__/src/localizer.cpp.o \
   CMakeFiles/localiser.dir/__/src/corner_detector.cpp.o \
+  CMakeFiles/localiser.dir/__/src/room_layout.cpp.o \
   CMakeFiles/localiser.dir/home/usuario/robocomp/classes/rapplication/rapplication.cpp.o \
   CMakeFiles/localiser.dir/home/usuario/robocomp/classes/sigwatch/sigwatch.cpp.o \
   CMakeFiles/localiser.dir/home/usuario/robocomp/classes/grafcetStep/GRAFCETStep.cpp.o \
@@ -115,6 +116,8 @@ CMakeFiles/localiser.dir/__/src/simple_dwa.cpp.o:
 CMakeFiles/localiser.dir/__/src/localizer.cpp.o:
 
 CMakeFiles/localiser.dir/__/src/corner_detector.cpp.o:
+
+CMakeFiles/localiser.dir/__/src/room_layout.cpp.o:
 
 CMakeFiles/localiser.dir/home/usuario/robocomp/classes/rapplication/rapplication.cpp.o:
 
